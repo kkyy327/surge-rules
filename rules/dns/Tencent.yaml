@@ -1,10 +1,10 @@
 # NAME: Tencent
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 21:50:28
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2026-12-03 04:40:04
 no_resolve: true
 domain_set:
-  - wetv.qq.com
+  - slife.xy-asia.com
 domain_suffix_set:
   - 001dl.cn
   - 002dl.cn
@@ -41,7 +41,6 @@ domain_suffix_set:
   - 7888.com
   - 7grandcross.com
   - 91facts.com
-  - 97ting.com
   - 9uma.cn
   - abetterchoice.cn
   - accessibility-union.cn
@@ -62,41 +61,11 @@ domain_suffix_set:
   - acctdns.com
   - acctdns.net
   - acimg.cn
-  - ad.browser.qq.com
-  - ad.qq.com
-  - ad.qun.qq.com
-  - ad.tencentmusic.com
-  - ad.weixin.qq.com
-  - adbehavior.ximalaya.com
   - addpcn.com
-  - adfilter.imtt.qq.com
-  - adnet.qq.com
-  - adping.qq.com
-  - adpm.app.qq.com
-  - ads.service.kugou.com
-  - adsclick.qq.com
-  - adse.wsa.ximalaya.com
-  - adse.ximalaya.com
-  - adserviceretry.kglink.cn
-  - adserviceretry.kugou.com
-  - adsfile.qq.com
-  - adshmmsg.qq.com
   - adshonor.net
-  - adslvfile.qq.com
-  - adslvseed.qq.com
-  - adsmind.apdcdn.tc.qq.com
-  - adsqqclick.qq.com
-  - adstats.tencentmusic.com
-  - adstestview.qq.com
-  - adsview.qq.com
-  - adsview2.qq.com
-  - adv.app.qq.com
-  - adver.qq.com
-  - aegis.qq.com
   - agcloudcs.com
   - agpolis.com
   - aigclsp.com
-  - aireads.cn
   - aitangyou.com
   - aitransfy.com
   - aizools.com
@@ -108,34 +77,6 @@ domain_suffix_set:
   - anticheatexpert.com
   - anxin.link
   - aoxingrelang.com
-  - ap-bangkok.myqcloud.com
-  - ap-bangkok.tencentcos.cn
-  - ap-bangkok.tencentcos.com
-  - ap-bangkok.tencentcos.com.cn
-  - ap-hongkong.myqcloud.com
-  - ap-hongkong.tencentcos.cn
-  - ap-hongkong.tencentcos.com
-  - ap-hongkong.tencentcos.com.cn
-  - ap-jakarta.myqcloud.com
-  - ap-jakarta.tencentcos.cn
-  - ap-jakarta.tencentcos.com
-  - ap-jakarta.tencentcos.com.cn
-  - ap-mumbai.myqcloud.com
-  - ap-mumbai.tencentcos.cn
-  - ap-mumbai.tencentcos.com
-  - ap-mumbai.tencentcos.com.cn
-  - ap-seoul.myqcloud.com
-  - ap-seoul.tencentcos.cn
-  - ap-seoul.tencentcos.com
-  - ap-seoul.tencentcos.com.cn
-  - ap-singapore.myqcloud.com
-  - ap-singapore.tencentcos.cn
-  - ap-singapore.tencentcos.com
-  - ap-singapore.tencentcos.com.cn
-  - ap-tokyo.myqcloud.com
-  - ap-tokyo.tencentcos.cn
-  - ap-tokyo.tencentcos.com
-  - ap-tokyo.tencentcos.com.cn
   - apaas-zone-test.com
   - apcdns.com
   - apcdns.net
@@ -144,7 +85,6 @@ domain_suffix_set:
   - api-vod-qcloud.com
   - apigateway.info
   - apigwtencent.com
-  - aqqmusic.tc.qq.com
   - aqtwpc.com
   - aqtwwxemail.com
   - aquaterra.cn
@@ -158,24 +98,18 @@ domain_suffix_set:
   - autodnsv1.net
   - autolabautobus.cn
   - backupdesktopcloud.com
-  - badjs.weixinbridge.com
   - battlecare.net
   - bcfmglobal.com
-  - beacon.cdn.qq.com
-  - beacon.qq.com
-  - beaconcdn.qq.com
   - behaviac.com
   - bgrwgglz.com
   - binaryai.cn
   - binaryai.net
   - binaryai.tech
-  - binglianhuajianzhan.com
   - bitosscdn.com
   - bj-tencentclb.cloud
   - bj-tencentclb.com
   - bj-tencentclb.net
   - bj-tencentclb.work
-  - bj.file.myqcloud.com
   - bjjr-tencentclb.cloud
   - bjjr-tencentclb.com
   - bjjr-tencentclb.net
@@ -193,8 +127,6 @@ domain_suffix_set:
   - box-anchor.com
   - bqqpx.com
   - brawlstars.cn
-  - btrace.qq.com
-  - bugly.qq.com
   - build9s.io
   - building9s.io
   - businessinchina.com.cn
@@ -204,14 +136,12 @@ domain_suffix_set:
   - ca-tencentclb.com
   - ca-tencentclb.net
   - ca-tencentclb.work
-  - ca.file.myqcloud.com
   - calatopia.com
   - carbonxprogram.com
   - cd-tencentclb.cloud
   - cd-tencentclb.com
   - cd-tencentclb.net
   - cd-tencentclb.work
-  - cd.file.myqcloud.com
   - cdn-go.cn
   - cdn2-go.cn
   - cdndoctor.com
@@ -237,14 +167,6 @@ domain_suffix_set:
   - cgoec-tencentclb.com
   - cgoec-tencentclb.net
   - cgoec-tencentclb.work
-  - chatdrama.cn
-  - chatdrama.net
-  - chatqidian.cn
-  - chatqidian.net
-  - chattext.cn
-  - chatwrite.net
-  - chatxiaoxiang.com
-  - chatyuewen.cn
   - chinatechie.cn
   - chinatechie.com
   - chinatechie.com.cn
@@ -307,17 +229,8 @@ domain_suffix_set:
   - computeinit.com
   - comsenz.com
   - coolsite.vip
-  - cosbj.myqcloud.com
-  - cosca.myqcloud.com
-  - coscd.myqcloud.com
   - cosdnsresolve-wxzf.com
   - cosdnsresolve.com
-  - cosger.myqcloud.com
-  - cosgz.myqcloud.com
-  - coshk.myqcloud.com
-  - cossgp.myqcloud.com
-  - cossh.myqcloud.com
-  - costj.myqcloud.com
   - cq-tencentclb.cloud
   - cq-tencentclb.com
   - cq-tencentclb.net
@@ -373,7 +286,6 @@ domain_suffix_set:
   - discuz.com
   - discuz.net
   - discuz.org
-  - dishu3.com
   - dllzff.cn
   - dns.pub
   - dnsapi.cn
@@ -441,7 +353,6 @@ domain_suffix_set:
   - dnsxv5.com
   - dnsxv5.net
   - doh.pub
-  - dot.pub
   - dothework.cn
   - douyu.com
   - douyu.tv
@@ -459,7 +370,6 @@ domain_suffix_set:
   - e-jitp-dom.net
   - e-jitp-glo.com
   - e-jitp-glo.net
-  - e.qq.com
   - easyfunfun.com
   - econtactsplus.com
   - ectencent.cn
@@ -538,19 +448,10 @@ domain_suffix_set:
   - ettdns.net
   - ettdnsv.com
   - ettdnsv.net
-  - eu-frankfurt.myqcloud.com
-  - eu-frankfurt.tencentcos.cn
-  - eu-frankfurt.tencentcos.com
-  - eu-frankfurt.tencentcos.com.cn
-  - eu-moscow.myqcloud.com
-  - eu-moscow.tencentcos.cn
-  - eu-moscow.tencentcos.com
-  - eu-moscow.tencentcos.com.cn
   - events.pub
   - exmailgz.com
   - extqq.com
   - eyaodev.xyz
-  - fanxingliveshow.com
   - fatfreader.com
   - feie.work
   - ffbuddy.com
@@ -689,19 +590,14 @@ domain_suffix_set:
   - gcloudgbs.com
   - gcloudsdk.com
   - gcloudsvcs.com
-  - gdt.qq.com
   - gdtadx.com
   - gdtimg.com
   - geekpwn.com
-  - ger.file.myqcloud.com
-  - ggoplay.com
-  - ggowan.com
   - gitdrone.cn
   - globaltenpay.cn
   - globaltenpay.com
   - gmedev.cn
   - gmertc.com
-  - go2map.com
   - gongyi.net
   - goto-game.cn
   - goto-game.com
@@ -711,7 +607,6 @@ domain_suffix_set:
   - goto-game.net.cn
   - goto-game.org
   - gotolink.net
-  - gouhuo.qq.com
   - govqcloud.com
   - govtcloud.cn
   - gqqsm.com
@@ -729,7 +624,6 @@ domain_suffix_set:
   - gz-tencentclb.com
   - gz-tencentclb.net
   - gz-tencentclb.work
-  - gz.file.myqcloud.com
   - gzlwycft-tencentclb.cloud
   - gzlwycft-tencentclb.com
   - gzlwycft-tencentclb.net
@@ -748,10 +642,8 @@ domain_suffix_set:
   - haina.com
   - haina.net
   - haiwaioo.com
-  - happyhlddz.com
   - hayday-game.cn
   - haydaypop.cn
-  - hdyxgame.com
   - helixapp.cn
   - helmicro.com
   - heyyo.com
@@ -767,17 +659,14 @@ domain_suffix_set:
   - hk-tencentclb.com
   - hk-tencentclb.net
   - hk-tencentclb.work
-  - hk.file.myqcloud.com
   - hkgcloudcs.com
   - hongxiu.com
   - hostacc.net
   - hostacc1.com
   - hostacc2.com
-  - hq-tracking.qq.com
   - hr-welink.com
   - hrcwelink.com
   - html5mark.com
-  - htrace.wetvinfo.com
   - huajiangai.com
   - huamengxiaoshuo.com
   - huya.com
@@ -787,7 +676,6 @@ domain_suffix_set:
   - hzec-tencentclb.com
   - hzec-tencentclb.net
   - hzec-tencentclb.work
-  - i.qq.com
   - iamvloger.com
   - iamvlogger.com
   - icpenguin.com
@@ -828,17 +716,13 @@ domain_suffix_set:
   - incentivepower.cn
   - industryai.com.cn
   - insightpower.cn
-  - inte.sogou.com
-  - inte.sogoucdn.com
   - intencent.com
   - intlgame.cn
-  - intltencentcos.com
   - ioasaas.com
   - iot-tencent.com
   - iqmie.com
   - isa0.cn
   - isd.com
-  - isdspeed.qq.com
   - ispqcloud.com
   - itddo2page.com
   - itopplay.com
@@ -871,38 +755,19 @@ domain_suffix_set:
   - jxqy.city
   - kachabank.com.cn
   - kefu01.com
-  - kg.qq.com
-  - kgimg.com
-  - kglink.cn
-  - koowo.cn
-  - koowo.com
   - kr-tencentclb.cloud
   - kr-tencentclb.com
   - kr-tencentclb.net
   - kr-tencentclb.work
   - kting.info
-  - ktv.com
-  - kugoo.com
-  - kugou.com
-  - kugou.net
-  - kugouaudio.com
-  - kugouipv6.com
-  - kugoukid.com
-  - kugouliveshow.com
-  - kugouringtone.com
-  - kugousenior.com
-  - kugoustore.com
-  - kugouvoice.com
-  - kugouyouth.com
   - kuledushu.com
-  - kuwo.cn
   - kwsou.cn
   - kxmz.org.cn
   - l1xn.cn
   - labycore.cn
   - lazyaudio.com
+  - lbs.gtimg.com
   - leshare.work
-  - levelinfinite.com
   - lexiang-app.com
   - lexiang-asset.com
   - lexiang-asset.net
@@ -923,11 +788,8 @@ domain_suffix_set:
   - lldlf.cn
   - lldlf.com
   - localxcafe.com
-  - log.tbs.qq.com
   - lrts.me
   - lssdexternal.com
-  - lu.sogou.com
-  - lu.sogoucdn.com
   - ludosuperstar.cn
   - ludosuperstar.com
   - ludoworld.cn
@@ -947,9 +809,9 @@ domain_suffix_set:
   - mandnsv1.net
   - map-tencent.cn
   - map-tencent.com
+  - map.qq.com
   - maplecheck.tech
   - maxgamehub.com
-  - mdt.qq.com
   - me-tencent.com
   - meitusiyu.com
   - metalrevolution.com
@@ -957,7 +819,6 @@ domain_suffix_set:
   - mgse.info
   - mh2u.cn
   - microaiav.com
-  - midasbuy.com
   - miloli.info
   - mini-program-acc.com
   - minishops.co
@@ -971,11 +832,8 @@ domain_suffix_set:
   - moco-game.cn
   - molo.cn
   - moneydata.hk
-  - monitor.music.qq.com
-  - monitor.uu.qq.com
   - morefunstudio.com
   - mps.live
-  - mpush.qq.com
   - mqqurl.com
   - mqzoneapp.com
   - mrrvendor.com
@@ -985,9 +843,7 @@ domain_suffix_set:
   - mszdld.com
   - mszdld.net
   - mting.info
-  - mtrace.qq.com
   - multimodalmatch.com
-  - music.qq.com
   - mxflutter.com
   - my-cpaas.com
   - my-imcloud.com
@@ -1008,18 +864,6 @@ domain_suffix_set:
   - myrtx.com
   - mytencentes.com
   - mytt.com
-  - na-ashburn.myqcloud.com
-  - na-ashburn.tencentcos.cn
-  - na-ashburn.tencentcos.com
-  - na-ashburn.tencentcos.com.cn
-  - na-siliconvalley.myqcloud.com
-  - na-siliconvalley.tencentcos.cn
-  - na-siliconvalley.tencentcos.com
-  - na-siliconvalley.tencentcos.com.cn
-  - na-toronto.myqcloud.com
-  - na-toronto.tencentcos.cn
-  - na-toronto.tencentcos.com
-  - na-toronto.tencentcos.com.cn
   - nagcloudcs.com
   - nazarstudios.com
   - nba.com
@@ -1033,7 +877,6 @@ domain_suffix_set:
   - nextplayground.com.cn
   - nextstudios.com
   - nextworkshop.net
-  - nikke-en.com
   - nintendoswitch.cn
   - nintendoswitch.com.cn
   - nj-tencentclb.cloud
@@ -1063,9 +906,6 @@ domain_suffix_set:
   - openhippy.com
   - openmidas.com
   - oracle-on-qcloud.cn
-  - oracle-tencent.cn
-  - oracle-tencent.com
-  - oracle-tencent.com.cn
   - oracle-tencent.net
   - oracle-tencent.net.cn
   - oracle-tencent.org
@@ -1080,7 +920,6 @@ domain_suffix_set:
   - pagedoo.cn
   - pagedoo.com
   - palmda.com
-  - pb.i.sogou.com
   - pcmgr-global.com
   - pcmgr-global.net
   - pdm.tech
@@ -1090,13 +929,9 @@ domain_suffix_set:
   - pfif.cn
   - pfif.com.cn
   - pfif.net.cn
-  - pgdt.gtimg.cn
   - pgosglobal.com
-  - pingjs.qq.com
-  - pinyin.cn
   - playbattleaces.com
   - plusrtc.com
-  - pmir.3g.qq.com
   - pn1waq.com
   - pokercup.net
   - polarismesh.cn
@@ -1116,7 +951,6 @@ domain_suffix_set:
   - pubghelper.com
   - pubgno1.cn
   - pubgtool.com
-  - push.qq.com
   - putdl.com
   - qbanking.cn
   - qbview.com
@@ -1136,7 +970,6 @@ domain_suffix_set:
   - qcloudcdn.cn
   - qcloudcdn.com
   - qcloudcdn.com.cn
-  - qcloudcdn.xn--fiqs8s
   - qcloudcdnsrc.com
   - qcloudcdntest.cn
   - qcloudcjgj.cn
@@ -1171,7 +1004,6 @@ domain_suffix_set:
   - qcloudzygj.cn
   - qcloudzygj.com
   - qcly.xyz
-  - qd.ink
   - qdcloudsolution.com
   - qdd.gd
   - qdd.gg
@@ -1231,7 +1063,6 @@ domain_suffix_set:
   - qqcfw.net
   - qqclass.com
   - qqclock.com
-  - qqdata.ab.qq.com
   - qqdr.com
   - qqexpert.cn
   - qqexpert.com
@@ -1254,8 +1085,6 @@ domain_suffix_set:
   - qqmapyx.com
   - qqmra.cn
   - qqmra.com
-  - qqmusic.com
-  - qqmusic.qq.com
   - qqmusic.store
   - qqnaozhong.com
   - qqopenapp.com
@@ -1324,38 +1153,25 @@ domain_suffix_set:
   - readnovel.com
   - realcybertron.com
   - realmofswords.com
-  - report.qqweb.qq.com
-  - report.tencentmusic.com
   - ricenter.cn
   - ringofelysium.com
   - ringofelysiumonline.com
   - rmall-solution.com
-  - rmonitor.qq.com
   - rmwxgame.com
   - roblox.cn
-  - roblox.qq.com
-  - robloxdev.cn
-  - roco.qq.com
   - romzj.com
   - ronghe-edu.org.cn
   - rongheedu.org.cn
-  - rongshuxia.com
   - rootjl.com
   - rtx.com.cn
   - rtxapp.com
   - rtxonline.com
-  - rumt-sg.com
-  - rumt-us.com
   - rumt-zh.com
   - ruyh.cn
   - rxwsls.com
   - rxwsls.net
   - s-tech.com
   - s0ox.cn
-  - sa-saopaulo.myqcloud.com
-  - sa-saopaulo.tencentcos.cn
-  - sa-saopaulo.tencentcos.com
-  - sa-saopaulo.tencentcos.com.cn
   - sa-tencentclb.cloud
   - sa-tencentclb.com
   - sa-tencentclb.net
@@ -1369,7 +1185,6 @@ domain_suffix_set:
   - sao-tencentclb.net
   - sao-tencentclb.work
   - sccreator.cn
-  - sccreators.cn
   - scescdn.cn
   - scid.cn
   - scl0.cn
@@ -1385,18 +1200,12 @@ domain_suffix_set:
   - sg-tencentclb.com
   - sg-tencentclb.net
   - sg-tencentclb.work
-  - sg.cn
-  - sgp.file.myqcloud.com
   - sgrastudio.com
-  - sgtmos.com
   - sgurl.cn
-  - sgyeyou.com
-  - sgyouxi.com
   - sh-tencentclb.cloud
   - sh-tencentclb.com
   - sh-tencentclb.net
   - sh-tencentclb.work
-  - sh.file.myqcloud.com
   - shadc-tencentclb.cloud
   - shadc-tencentclb.com
   - shadc-tencentclb.net
@@ -1434,33 +1243,19 @@ domain_suffix_set:
   - sjwec-tencentclb.com
   - sjwec-tencentclb.net
   - sjwec-tencentclb.work
-  - skydweller.cn
   - smoba.net
   - smtcdns.com
   - smtcdns.net
   - snapplay.com
-  - sngmta.qq.com
   - snoba.net
-  - sogo.com
   - sogou-compress.com
   - sogou-diskmgr.com
-  - sogou-inc.com
   - sogou-inner.com
   - sogou-kantu-pic.com
   - sogou-kantu.com
-  - sogou-op.org
   - sogou-pdf.com
   - sogou-wallpaper.com
-  - sogou.cn
-  - sogou.com
-  - sogou.com.cn
-  - sogou.net
-  - sogoucdn.com
-  - sogoucdndl.com
-  - sogouimecdn.com
   - soso.com
-  - soso.com.cn
-  - sososnap.com
   - spark-page.com
   - spark-page0.com
   - spark-page1.com
@@ -1484,7 +1279,6 @@ domain_suffix_set:
   - srmkp.cn
   - ssibility-union.com.cn
   - starlakelab.com
-  - stat.y.qq.com
   - stor-helper.com
   - sundaydragon.com
   - supercellcommunity.cn
@@ -1496,7 +1290,6 @@ domain_suffix_set:
   - swd7.cn
   - systemserviceable.com
   - syurl.cn
-  - syxlgame.com
   - szjr-tencentclb.cloud
   - szjr-tencentclb.com
   - szjr-tencentclb.net
@@ -1524,7 +1317,6 @@ domain_suffix_set:
   - tairos.cc
   - tairos.net
   - tairos.tech
-  - tajs.qq.com
   - tamaegis.com
   - tamlab.net
   - tanlive.cn
@@ -1603,7 +1395,6 @@ domain_suffix_set:
   - tcloudscdn.net
   - tcmppcloud.com
   - tcsdk.com
-  - tcss.qq.com
   - td2cn.com
   - tdlcdn.com
   - tdlcdn.net
@@ -1735,7 +1526,6 @@ domain_suffix_set:
   - techo.chat
   - techo.pub
   - techo.show
-  - teemo.cn
   - tefscloud.com
   - tefscloud.net
   - ten.design
@@ -1810,7 +1600,6 @@ domain_suffix_set:
   - tencentclb.zone
   - tencentcloud-aiot.com
   - tencentcloud-demo.com
-  - tencentcloud.com
   - tencentcloud.io
   - tencentcloudapi.cn
   - tencentcloudapi.com
@@ -2005,7 +1794,6 @@ domain_suffix_set:
   - tencentfoundation.org
   - tencentga.com
   - tencentgames.co
-  - tencentgames.com
   - tencentgames.us
   - tencentgme.com
   - tencentgoosefs.cn
@@ -2047,7 +1835,6 @@ domain_suffix_set:
   - tencentmfa.com
   - tencentmfa.com.cn
   - tencentmind.com
-  - tencentmiying.com
   - tencentmovie.com
   - tencentmusic.com
   - tencentntp.cn
@@ -2133,7 +1920,6 @@ domain_suffix_set:
   - tengyunqq.com
   - tenovatech.com
   - tenpay.com
-  - tenpayglobal.com
   - tenpayglobal.com.cn
   - tensure.com
   - tenwukong.com
@@ -2166,7 +1952,6 @@ domain_suffix_set:
   - thecss.cn
   - thegreatwallpro.cn
   - thepredictivemodel.com
-  - theta.sogoucdn.com
   - tiantiancaige.com
   - tianxiawuzei.org
   - tianyutest.com
@@ -2176,11 +1961,8 @@ domain_suffix_set:
   - timibase.com
   - timmerse.com
   - tingbook.com
-  - tingmall.com
   - tisi.org
   - titanm.com
-  - tj.file.myqcloud.com
-  - tjstats.com
   - tlbsbigdata.com
   - tlinkaccess.cn
   - tlinkaccess.com
@@ -2315,8 +2097,6 @@ domain_suffix_set:
   - tmcdl.cn
   - tmcqd.cn
   - tmcyx.cn
-  - tmead.y.qq.com
-  - tmeadcomm.y.qq.com
   - tmecd.com
   - tmfcloud.com
   - tmgdb.cn
@@ -2339,18 +2119,15 @@ domain_suffix_set:
   - tpe-tencentclb.work
   - tpiccdn.com
   - tpiccdn.net
-  - tpstelemetry.tencent.com
   - tqapp.cn
   - tqapp.com
   - tqapp.net
   - tquic.net
-  - trace.qq.com
   - tri.cn
   - trimg.cn
   - trpc.center
   - trpc.group
   - trpc.tech
-  - trpc.xn--fiqs8s
   - trtccloud.com
   - trtccloud.net
   - trtcrecover.com
@@ -2440,13 +2217,12 @@ domain_suffix_set:
   - ugcimg.cn
   - ugdtimg.com
   - uisa0.cn
-  - ultimatemusic.cn
   - um.run
   - uncnn.cn
   - univod.cn
+  - up-hl.3g.qq.com
   - upqzfile.com
   - upqzfilebk.com
-  - uranus.sogou.com
   - url.cn
   - urldx.cn
   - urlget.cn
@@ -2467,7 +2243,6 @@ domain_suffix_set:
   - v-jitp-dom.net
   - v-jitp-glo.com
   - v-jitp-glo.net
-  - v.qq.com
   - v2xdatacenter.com
   - v2xdatasource.com
   - v2xengine.com
@@ -2480,7 +2255,6 @@ domain_suffix_set:
   - vcloudvod.com
   - vcloudvod.net
   - vendor-src-eo.com
-  - video.qq.com
   - videohudong.com
   - videoxiaoyouxi.com
   - videoyx.com
@@ -2532,17 +2306,16 @@ domain_suffix_set:
   - vurl.tech
   - vurl1.cn
   - vurl3.vip
+  - vweixinthumb.tc.qq.com
   - vxo7tu.com
   - wangzherongyao.com
   - wanjiashow.com
-  - wannianqingjianzhan.com
   - warframeofficial.com
   - wavecommittee.com
   - wcbygame.com
   - we-park.cn
   - we-pass.com
   - webacc.net
-  - webnovel.com
   - websec1.com
   - websec1.net
   - wechat.com
@@ -2558,6 +2331,7 @@ domain_suffix_set:
   - wechatlegal.net
   - wechatmessenger.com
   - wechatmessenger.us
+  - wechatos.net
   - wechatpay.cn
   - wechatpay.com
   - wechatpay.com.hk
@@ -2577,6 +2351,7 @@ domain_suffix_set:
   - weisurvey.com
   - weisurvey.net
   - weixin.com
+  - weixin.qq.com
   - weixinbridge.com
   - weixindevelop.com
   - weixinsxy.com
@@ -2588,8 +2363,6 @@ domain_suffix_set:
   - wesing-game.com
   - wesingapp.cn
   - wesingapp.com
-  - wesure.cn
-  - wesure100.com
   - wetest.cn
   - wetest.host
   - wetest.net
@@ -2609,7 +2382,6 @@ domain_suffix_set:
   - whyrtc.com
   - wisefx.cn
   - wisefx.com
-  - wit.qq.com
   - withzz.com
   - wizsci.com
   - wkdimg.com
@@ -2629,8 +2401,10 @@ domain_suffix_set:
   - wujicode.com
   - wujisite.com
   - wujistatic.com
-  - wuliao.epro.sogou.com
+  - wx.gtimg.com
+  - wx.qq.com
   - wxamedia.com
+  - wxapp.tc.qq.com
   - wxaurl.cn
   - wxcloudrun.com
   - wxgamemini.com
@@ -2642,6 +2416,7 @@ domain_suffix_set:
   - wxmpurl.cn
   - wxpayglobal.cn
   - wxpayui.com
+  - wxs.qq.com
   - wxscan.cn
   - wxshops.co
   - wxutil.com
@@ -2658,8 +2433,6 @@ domain_suffix_set:
   - xgz0.cn
   - xgz1.cn
   - xgz2.cn
-  - xiangrikuijianzhan.com
-  - xiangrikuisite.com
   - xijingjianzhan.com
   - xijingjianzhan0.com
   - xijingjianzhan1.com
@@ -2671,18 +2444,12 @@ domain_suffix_set:
   - xijingjianzhan7.com
   - xijingjianzhan8.com
   - xijingjianzhan9.com
-  - ximalaya.com
   - xindongdinglv.com
-  - xinyan.cn
   - xinyueclub.com
   - xiyec-tencentclb.cloud
   - xiyec-tencentclb.com
   - xiyec-tencentclb.net
   - xiyec-tencentclb.work
-  - xmcdn.com
-  - xn--9kq08tx0l32hqi5c.cn
-  - xn--owtw8cc49ajfl.cn
-  - xn--qq-ii1f545e.xn--fiqs8s
   - xn--r70as2s.xn--fiqs8s
   - xqa1.cn
   - xqd1.cn
@@ -2695,16 +2462,11 @@ domain_suffix_set:
   - xuz0.cn
   - xxsy.com
   - xxsy.net
-  - xxsypro.com
-  - y.qq.com
   - yakgamer.com
   - yayagushi.cn
   - yayagushi.com
-  - yeyousg.com
   - yfsail.net
   - yidiancun.cn
-  - yidianliulan.cn
-  - yidianliulan.com
   - yirgalab.com
   - ym.link
   - ym.run
@@ -2714,6 +2476,7 @@ domain_suffix_set:
   - yufuid.com
   - yufuid.com.cn
   - yufuid.net
+  - yun-hl.3g.qq.com
   - yunassess.com
   - yunji.work
   - yunjitele.com
@@ -2721,17 +2484,12 @@ domain_suffix_set:
   - yuntus.com
   - yuntus.com.cn
   - yuntus.net
-  - yuweikuijianzhan.com
   - yux.team
   - ywurl.cn
   - ywurl.com
-  - yxdmgame.com
   - yximg.cn
   - yxsgame.com
-  - yxwsgame.com
   - yxzggame.com
-  - yzyxgame.com
-  - zcjbgame.com
   - zenvideo.cn
   - zhiqi.info
   - zhixinliancos.cn
@@ -2757,34 +2515,237 @@ domain_suffix_set:
   - zw-tencentclb.work
   - zxgcloud.com
   - zxgstock.com
-ip_cidr_set:
-  - 101.32.104.4/32
-  - 101.32.104.41/32
-  - 101.32.104.56/32
-  - 101.32.118.25/32
-  - 101.32.133.16/32
-  - 101.32.133.209/32
-  - 101.32.133.53/32
-  - 103.238.16.0/23
-  - 103.7.28.0/22
-  - 103.7.28.0/24
-  - 103.7.29.0/24
-  - 103.7.30.0/24
-  - 103.7.31.0/24
-  - 119.147.8.78/32
-  - 120.41.44.0/32
-  - 122.5.0.129/32
-  - 129.226.107.244/32
-  - 129.226.3.47/32
-  - 140.249.239.0/32
-  - 140.249.28.0/32
-  - 150.138.137.0/32
-  - 150.139.143.0/32
-  - 27.159.95.0/32
-  - 58.58.81.129/32
-user_agent_set:
-  - "MOO%E9%9F%B3%E4%B9%90*"
-  - QQ%E9%9F%B3%E4%B9%90
-  - "TencentMidasConnect*"
-  - "live4iphone*"
-  - "qqlive4iphone*"
+domain_keyword_set:
+  - 101.226.129.
+  - 101.226.211.
+  - 101.226.222.
+  - 101.226.226.
+  - 101.227.162.
+  - 101.32.104.
+  - 101.32.118.
+  - 101.32.133.
+  - 101.33.110.
+  - 101.89.15.
+  - 101.89.38.
+  - 101.89.50.
+  - 101.91.22.
+  - 101.91.34.
+  - 101.91.37.
+  - 101.91.5.
+  - 101.91.69.
+  - 101.91.71.
+  - 106.225.231.
+  - 109.244.169.
+  - 110.52.193.
+  - 110.53.246.
+  - 111.0.26.
+  - 111.30.164.
+  - 111.45.68.
+  - 111.45.69.
+  - 111.45.70.
+  - 112.53.25.
+  - 112.53.36.
+  - 112.60.0.
+  - 112.60.13.
+  - 112.60.14.
+  - 112.60.8.
+  - 112.65.193.
+  - 112.90.43.
+  - 113.105.154.
+  - 113.105.165.
+  - 113.105.166.
+  - 113.96.154.
+  - 113.96.156.
+  - 113.96.16.
+  - 113.96.18.
+  - 113.96.202.
+  - 113.96.208.
+  - 113.96.209.
+  - 113.96.210.
+  - 113.96.232.
+  - 113.96.233.
+  - 113.96.237.
+  - 113.96.83.
+  - 113.96.98.
+  - 115.231.229.
+  - 115.238.197.
+  - 116.128.133.
+  - 116.128.163.
+  - 116.128.171.
+  - 116.253.60.
+  - 116.253.61.
+  - 117.135.133.
+  - 117.184.242.
+  - 117.187.243.
+  - 117.41.224.
+  - 119.147.190.
+  - 119.147.227.
+  - 119.147.83.
+  - 119.188.155.
+  - 119.39.81.
+  - 120.204.0.
+  - 120.204.10.
+  - 120.221.179.
+  - 120.232.27.
+  - 120.232.33.
+  - 120.232.65.
+  - 120.232.68.
+  - 120.233.36.
+  - 120.237.199.
+  - 120.241.149.
+  - 120.241.150.
+  - 120.241.17.
+  - 120.241.186.
+  - 120.241.189.
+  - 120.241.190.
+  - 120.241.21.
+  - 120.241.25.
+  - 120.241.92.
+  - 121.12.115.
+  - 121.14.142.
+  - 121.14.98.
+  - 121.51.124.
+  - 121.51.130.
+  - 122.225.36.
+  - 122.246.25.
+  - 123.150.208.
+  - 123.150.76.
+  - 123.151.190.
+  - 123.161.61.
+  - 123.184.36.
+  - 124.232.162.
+  - 129.226.107.
+  - 129.226.3.
+  - 14.17.41.
+  - 14.17.73.
+  - 14.18.175.
+  - 14.18.178.
+  - 14.18.180.
+  - 14.18.200.
+  - 14.18.245.
+  - 14.215.138.
+  - 14.215.158.
+  - 14.215.166.
+  - 14.215.167.
+  - 14.215.85.
+  - 14.22.0.
+  - 14.22.33.
+  - 14.22.4.
+  - 14.22.5.
+  - 14.29.100.
+  - 14.29.101.
+  - 140.207.119.
+  - 150.109.90.
+  - 157.148.33.
+  - 157.148.42.
+  - 157.148.45.
+  - 157.148.51.
+  - 157.148.55.
+  - 157.255.135.
+  - 157.255.173.
+  - 157.255.174.
+  - 157.255.192.
+  - 157.255.243.
+  - 157.255.244.
+  - 157.255.245.
+  - 163.177.81.
+  - 163.177.89.
+  - 163.177.90.
+  - 175.27.0.
+  - 175.6.13.
+  - 180.111.199.
+  - 180.163.15.
+  - 180.163.25.
+  - 180.163.26.
+  - 180.96.0.
+  - 180.96.2.
+  - 180.97.8.
+  - 182.254.78.
+  - 182.254.92.
+  - 183.131.56.
+  - 183.131.57.
+  - 183.192.169.
+  - 183.194.238.
+  - 183.195.236.
+  - 183.232.175.
+  - 183.232.246.
+  - 183.232.94.
+  - 183.232.95.
+  - 183.232.96.
+  - 183.240.115.
+  - 183.240.118.
+  - 183.240.48.
+  - 183.240.56.
+  - 183.240.80.
+  - 183.240.81.
+  - 183.3.224.
+  - 183.3.226.
+  - 183.3.233.
+  - 183.3.234.
+  - 183.3.235.
+  - 183.47.101.
+  - 183.47.115.
+  - 183.47.117.
+  - 183.47.97.
+  - 183.60.131.
+  - 183.60.155.
+  - 183.61.13.
+  - 203.205.232.
+  - 203.205.234.
+  - 203.205.235.
+  - 203.205.253.
+  - 203.205.254.
+  - 211.95.137.
+  - 211.95.138.
+  - 218.68.88.
+  - 218.68.90.
+  - 219.135.59.
+  - 220.194.91.
+  - 220.194.93.
+  - 220.196.144.
+  - 220.249.243.
+  - 221.181.97.
+  - 221.181.99.
+  - 223.166.152.
+  - 27.19.222.
+  - 36.136.108.
+  - 36.152.4.
+  - 36.155.202.
+  - 36.158.189.
+  - 36.158.242.
+  - 36.250.230.
+  - 42.187.131.
+  - 42.187.182.
+  - 42.187.184.
+  - 42.202.141.
+  - 43.156.222.
+  - 43.156.86.
+  - 58.144.193.
+  - 58.144.248.
+  - 58.247.204.
+  - 58.247.205.
+  - 58.250.136.
+  - 58.251.100.
+  - 58.251.111.
+  - 58.251.117.
+  - 58.251.80.
+  - 58.251.81.
+  - 58.251.82.
+  - 58.49.138.
+  - 59.36.89.
+  - 59.36.97.
+  - 59.37.96.
+  - 59.37.97.
+  - 60.13.97.
+  - 61.151.165.
+  - 61.151.167.
+  - 61.151.168.
+  - 61.151.183.
+  - 61.151.206.
+  - 61.151.207.
+  - 61.190.114.
+  - 61.191.60.
+  - 61.241.31.
+  - 61.241.44.
+  - 61.241.47.
+  - 61.241.49.
