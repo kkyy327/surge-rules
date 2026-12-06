@@ -1,13 +1,13 @@
 # NAME: Direct
 # REPO: https://github.com/kkyy327/surge-rules
 # UPSTREAM: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-03 04:37:31
+# UPDATED: 2026-12-06 16:14:38
 # DOMAIN: 79
-# DOMAIN-SUFFIX: 9478
+# DOMAIN-SUFFIX: 9481
 # DOMAIN-KEYWORD: 298
 # IP-CIDR: 193
 # IP-CIDR6: 98
-# TOTAL: 10150
+# TOTAL: 10153
 
 DOMAIN,ain.bgm.tv
 DOMAIN,alt1-mtalk.google.com
@@ -658,6 +658,7 @@ DOMAIN-SUFFIX,aardio.com
 DOMAIN-SUFFIX,aarkpbkc.com
 DOMAIN-SUFFIX,aatcmdvi.com
 DOMAIN-SUFFIX,abc-ca.com
+DOMAIN-SUFFIX,abcchina.com
 DOMAIN-SUFFIX,abcheadphones.com
 DOMAIN-SUFFIX,abchina.com
 DOMAIN-SUFFIX,abeatsbydrdre.com
@@ -4573,6 +4574,7 @@ DOMAIN-SUFFIX,icbc.co.id
 DOMAIN-SUFFIX,icbc.co.jp
 DOMAIN-SUFFIX,icbc.co.kr
 DOMAIN-SUFFIX,icbc.co.nl
+DOMAIN-SUFFIX,icbc.com
 DOMAIN-SUFFIX,icbc.com.au
 DOMAIN-SUFFIX,icbc.com.es
 DOMAIN-SUFFIX,icbc.com.kh
@@ -9431,6 +9433,7 @@ DOMAIN-SUFFIX,z82a3814j5.com
 DOMAIN-SUFFIX,z8cqv59kh3ip.com
 DOMAIN-SUFFIX,za.group
 DOMAIN-SUFFIX,za8g1nx4ft.com
+DOMAIN-SUFFIX,zabank.com
 DOMAIN-SUFFIX,zabank.com.hk
 DOMAIN-SUFFIX,zaifan.com
 DOMAIN-SUFFIX,zampda.net
