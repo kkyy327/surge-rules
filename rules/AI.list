@@ -3,9 +3,9 @@
 # 合并自 115302zl/Apple-AI.list + 115302zl/siri.list (2026-10-17)
 # 用法: RULE-SET,<url>,AI
 # 注意: 必须放在 Apple 直连规则之前
+# 2026-12-09: 摘除 gspe1-ssl.ls.apple.com 与 apps.mzstatic.com（苹果服务走直连，避免绕 Aigc 变慢）
 DOMAIN-KEYWORD,siri,AI
 DOMAIN,guzzoni.apple.com,AI
-DOMAIN,gspe1-ssl.ls.apple.com,AI
 DOMAIN,mask.apple-dns.net,AI
 DOMAIN,mask-t.apple-dns.net,AI
 DOMAIN,mask-api.icloud.com,AI
@@ -19,7 +19,6 @@ DOMAIN-SUFFIX,apple-relay.fastly-edge.com,AI
 DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net,AI
 DOMAIN-SUFFIX,mask.icloud.com,AI
 DOMAIN-SUFFIX,mask-h2.icloud.com,AI
-DOMAIN-SUFFIX,apps.mzstatic.com,AI
 
 # ── ChatGPT / Claude（2026-10-25 从 Proxy 聚合并入 AI 组）──
 DOMAIN,browser-intake-datadoghq.com,AI
