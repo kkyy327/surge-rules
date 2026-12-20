@@ -1,6 +1,6 @@
 # NAME: AI
 # REPO: https://github.com/kkyy327/surge-rules
-# 合并自 115302zl/Apple-AI.list + 115302zl/siri.list (2026-10-17)
+# 合并自 115302zl/Apple-AI.list + 115302zl/siri.list (2026-10-17)；2026-12-20 起参考上游 legolasljl/SurgeRule Apple-AI.list 补全
 # 用法: RULE-SET,<url>,AI
 # 注意: 必须放在 Apple 直连规则之前
 # 2026-12-09: 摘除 gspe1-ssl.ls.apple.com 与 apps.mzstatic.com（苹果服务走直连，避免绕 Aigc 变慢）
@@ -19,6 +19,17 @@ DOMAIN-SUFFIX,apple-relay.fastly-edge.com,AI
 DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net,AI
 DOMAIN-SUFFIX,mask.icloud.com,AI
 DOMAIN-SUFFIX,mask-h2.icloud.com,AI
+# 2026-12-20 补全 PCC/Siri（上游 legolasljl/SurgeRule Apple-AI.list，2026-12-19 更新；ropes/issuer/app.apple.com 为实测/社区 PCC 网关，上游亦缺 ropes/mask 故保留本地 mask 系列；不加 gspe1-ssl）
+DOMAIN,ropes.apple.com,AI
+DOMAIN-SUFFIX,issuer.apple.com,AI
+DOMAIN-SUFFIX,app.apple.com,AI
+DOMAIN,api-siri-prod.apple.com,AI
+DOMAIN,dejavu.apple.com,AI
+DOMAIN,sequoia.apple.com,AI
+DOMAIN-SUFFIX,siri.apple.com,AI
+DOMAIN-SUFFIX,guzzoni.apple.com,AI
+DOMAIN-SUFFIX,guzzoni-apple-com.v.aaplimg.com,AI
+DOMAIN-SUFFIX,apple-carry-relay.cloudflare.com,AI
 
 # ── ChatGPT / Claude（2026-10-25 从 Proxy 聚合并入 AI 组）──
 DOMAIN,browser-intake-datadoghq.com,AI
