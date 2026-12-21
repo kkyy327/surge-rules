@@ -1,7 +1,7 @@
 # NAME: China
 # AUTHOR: blackmatrix7
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-03 04:40:04
+# UPDATED: 2026-12-21 15:15:03
 no_resolve: true
 domain_set:
   - ain.bgm.tv
@@ -654,6 +654,7 @@ domain_suffix_set:
   - aarkpbkc.com
   - aatcmdvi.com
   - abc-ca.com
+  - abcchina.com
   - abcheadphones.com
   - abchina.com
   - abeatsbydrdre.com
@@ -4569,6 +4570,7 @@ domain_suffix_set:
   - icbc.co.jp
   - icbc.co.kr
   - icbc.co.nl
+  - icbc.com
   - icbc.com.au
   - icbc.com.es
   - icbc.com.kh
@@ -9426,6 +9428,7 @@ domain_suffix_set:
   - z8cqv59kh3ip.com
   - za.group
   - za8g1nx4ft.com
+  - zabank.com
   - zabank.com.hk
   - zaifan.com
   - zampda.net
