@@ -94,3 +94,15 @@ DOMAIN,d34c7q5wjf4spy.cloudfront.net,AI
 DOMAIN-SUFFIX,hark.com,AI
 DOMAIN,hark-media-prod.s3.us-west-2.amazonaws.com,AI
 DOMAIN,hark-media-prod.s3.amazonaws.com,AI
+DOMAIN,seed.siri.apple.com,AI
+DOMAIN,apple-relay.apple.com,AI
+DOMAIN,apple-relay.cloudflare.com,AI
+DOMAIN,apple-relay.fastly-edge.com,AI
+DOMAIN,cp4.cloudflare.com,AI
+DOMAIN,apple-relay.mask.apple-dns.net,AI
+DOMAIN,mask-api.fe2.apple-dns.net,AI
+DOMAIN,apple-carry-relay.cloudflare.com,AI
+DOMAIN,gateway.icloud.com,AI
+DOMAIN,probe.icloud.com,AI
+DOMAIN,metrics.icloud.com,AI
+DOMAIN,wps.apple.com,AI
