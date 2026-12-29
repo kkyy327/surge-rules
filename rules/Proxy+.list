@@ -1,13 +1,13 @@
 # NAME: Proxy+
 # REPO: https://github.com/kkyy327/surge-rules
 # UPSTREAM: https://github.com/mingforge/ios-rules + https://github.com/Loyalsoldier/surge-rules（仅 proxy.txt）
-# UPDATED: 2026-12-25 15:02:51
-# DOMAIN: 283
-# DOMAIN-SUFFIX: 28495
+# UPDATED: 2026-12-29 09:41:17
+# DOMAIN: 284
+# DOMAIN-SUFFIX: 28526
 # DOMAIN-KEYWORD: 68
 # IP-CIDR: 2550
 # IP-CIDR6: 224
-# TOTAL: 31627
+# TOTAL: 31659
 
 DOMAIN,1password.drift.click
 DOMAIN,adobeereg.com
@@ -146,6 +146,7 @@ DOMAIN,ntp6.ntp-servers.net
 DOMAIN,ntp7.ntp-servers.net
 DOMAIN,ntppool1.time.nl
 DOMAIN,ntppool2.time.nl
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io
 DOMAIN,ood.opsource.net
 DOMAIN,openapi.youdao.com
@@ -2146,6 +2147,7 @@ DOMAIN-SUFFIX,annas-archive.org
 DOMAIN-SUFFIX,annas-archive.se
 DOMAIN-SUFFIX,annatam.com
 DOMAIN-SUFFIX,annstores.net
+DOMAIN-SUFFIX,anntw.com
 DOMAIN-SUFFIX,annualpelvicexam.com
 DOMAIN-SUFFIX,annualreviews.org
 DOMAIN-SUFFIX,anobii.com
@@ -2738,6 +2740,7 @@ DOMAIN-SUFFIX,asianxxxvideos.cc
 DOMAIN-SUFFIX,asiaone.com
 DOMAIN-SUFFIX,asiasociety.org
 DOMAIN-SUFFIX,asiatgp.com
+DOMAIN-SUFFIX,asiatimes.com
 DOMAIN-SUFFIX,asiatoday.us
 DOMAIN-SUFFIX,asjmapihost.cc
 DOMAIN-SUFFIX,ask.com
@@ -5129,6 +5132,7 @@ DOMAIN-SUFFIX,bunbunhk.com
 DOMAIN-SUFFIX,bunny.net
 DOMAIN-SUFFIX,bunnycdn.com
 DOMAIN-SUFFIX,bunnylust.com
+DOMAIN-SUFFIX,bunshun.jp
 DOMAIN-SUFFIX,burningcamel.com
 DOMAIN-SUFFIX,burstly.net
 DOMAIN-SUFFIX,burstlyrewards.com
@@ -5861,9 +5865,11 @@ DOMAIN-SUFFIX,cherrysave.com
 DOMAIN-SUFFIX,chess.com
 DOMAIN-SUFFIX,chesscomfiles.com
 DOMAIN-SUFFIX,chhongbi.org
+DOMAIN-SUFFIX,chiangraitimes.com
 DOMAIN-SUFFIX,chianxv.buzz
 DOMAIN-SUFFIX,chibabank.co.jp
 DOMAIN-SUFFIX,chibakogyo-bank.co.jp
+DOMAIN-SUFFIX,chibanippo.co.jp
 DOMAIN-SUFFIX,chicagolandbmw.com
 DOMAIN-SUFFIX,chicagoncmtv.com
 DOMAIN-SUFFIX,chicksonblackdicks.com
@@ -5988,6 +5994,7 @@ DOMAIN-SUFFIX,chuangb15.xyz
 DOMAIN-SUFFIX,chubbypornonly.com
 DOMAIN-SUFFIX,chubold.com
 DOMAIN-SUFFIX,chubun.com
+DOMAIN-SUFFIX,chugoku-np.co.jp
 DOMAIN-SUFFIX,chugokubank.co.jp
 DOMAIN-SUFFIX,chuizi.net
 DOMAIN-SUFFIX,chuneo.xyz
@@ -7325,6 +7332,7 @@ DOMAIN-SUFFIX,diabrowser.engineering
 DOMAIN-SUFFIX,dialga.com
 DOMAIN-SUFFIX,dialogflow.com
 DOMAIN-SUFFIX,diamantewebcam.com
+DOMAIN-SUFFIX,diamond.jp
 DOMAIN-SUFFIX,diamondgirls.co.uk
 DOMAIN-SUFFIX,diamondgirlstudio.com
 DOMAIN-SUFFIX,dianapost.com
@@ -11642,6 +11650,7 @@ DOMAIN-SUFFIX,guishan.org
 DOMAIN-SUFFIX,gumroad.com
 DOMAIN-SUFFIX,gun-world.net
 DOMAIN-SUFFIX,gunmabank.co.jp
+DOMAIN-SUFFIX,gunosy.com
 DOMAIN-SUFFIX,gunsamerica.com
 DOMAIN-SUFFIX,gunsandammo.com
 DOMAIN-SUFFIX,guo.media
@@ -12359,6 +12368,7 @@ DOMAIN-SUFFIX,hockeyapp.net
 DOMAIN-SUFFIX,hoes.com
 DOMAIN-SUFFIX,hoge.7jp.info
 DOMAIN-SUFFIX,hojemacau.com.mo
+DOMAIN-SUFFIX,hokkaido-np.co.jp
 DOMAIN-SUFFIX,hokkoku.co.jp
 DOMAIN-SUFFIX,hokuetsubank.co.jp
 DOMAIN-SUFFIX,hokutobank.co.jp
@@ -12913,6 +12923,7 @@ DOMAIN-SUFFIX,i-book.com
 DOMAIN-SUFFIX,i-book.net
 DOMAIN-SUFFIX,i-cable.com
 DOMAIN-SUFFIX,i-cablecomm.com
+DOMAIN-SUFFIX,i-meihua.com
 DOMAIN-SUFFIX,i-mobile.co.jp
 DOMAIN-SUFFIX,i-o-u.info
 DOMAIN-SUFFIX,i-scmp.com
@@ -14098,6 +14109,7 @@ DOMAIN-SUFFIX,izihost.org
 DOMAIN-SUFFIX,izles.net
 DOMAIN-SUFFIX,izlesem.org
 DOMAIN-SUFFIX,izmirautodeskegitimleri.com
+DOMAIN-SUFFIX,j-cast.com
 DOMAIN-SUFFIX,j.mp
 DOMAIN-SUFFIX,j2objc.org
 DOMAIN-SUFFIX,jabcomix.com
@@ -14323,6 +14335,7 @@ DOMAIN-SUFFIX,jayspov.net
 DOMAIN-SUFFIX,jb.gg
 DOMAIN-SUFFIX,jb22.lol
 DOMAIN-SUFFIX,jbe-platform.com
+DOMAIN-SUFFIX,jbpress.ismedia.jp
 DOMAIN-SUFFIX,jbtalks.cc
 DOMAIN-SUFFIX,jbtalks.com
 DOMAIN-SUFFIX,jburl.top
@@ -14693,6 +14706,7 @@ DOMAIN-SUFFIX,kamisama-day.jp
 DOMAIN-SUFFIX,kamisama-maeda-lab.com
 DOMAIN-SUFFIX,kamkombank.ru
 DOMAIN-SUFFIX,kampalaexclusiveescorts.com
+DOMAIN-SUFFIX,kanaloco.jp
 DOMAIN-SUFFIX,kanav.info
 DOMAIN-SUFFIX,kangye.org
 DOMAIN-SUFFIX,kankan.today
@@ -14949,6 +14963,7 @@ DOMAIN-SUFFIX,knowyourmeme.com
 DOMAIN-SUFFIX,knoxemm.com
 DOMAIN-SUFFIX,koalaporn.com
 DOMAIN-SUFFIX,kobbeatssbydredk.com
+DOMAIN-SUFFIX,kobe-np.co.jp
 DOMAIN-SUFFIX,kobe-pastel.com
 DOMAIN-SUFFIX,kobo.com
 DOMAIN-SUFFIX,kobobooks.com
@@ -15066,6 +15081,7 @@ DOMAIN-SUFFIX,kyodonews.jp
 DOMAIN-SUFFIX,kyodonews.net
 DOMAIN-SUFFIX,kyofun.com
 DOMAIN-SUFFIX,kyohk.net
+DOMAIN-SUFFIX,kyoto-np.co.jp
 DOMAIN-SUFFIX,kyotobank.co.jp
 DOMAIN-SUFFIX,kyoyue.com
 DOMAIN-SUFFIX,kyurem.com
@@ -17971,6 +17987,8 @@ DOMAIN-SUFFIX,newnews.ca
 DOMAIN-SUFFIX,newpipe.net
 DOMAIN-SUFFIX,newpppp.com
 DOMAIN-SUFFIX,news.co.uk
+DOMAIN-SUFFIX,news.livedoor.com
+DOMAIN-SUFFIX,news.ntv.co.jp
 DOMAIN-SUFFIX,news1.kr
 DOMAIN-SUFFIX,news18.com
 DOMAIN-SUFFIX,newsamerica.com
@@ -17985,6 +18003,7 @@ DOMAIN-SUFFIX,newscorp.com
 DOMAIN-SUFFIX,newscorpaustralia.com
 DOMAIN-SUFFIX,newsdetox.ca
 DOMAIN-SUFFIX,newsdh.com
+DOMAIN-SUFFIX,newsdig.tbs.co.jp
 DOMAIN-SUFFIX,newsensations.com
 DOMAIN-SUFFIX,newsextv.com
 DOMAIN-SUFFIX,newsexwap.com
@@ -18000,6 +18019,7 @@ DOMAIN-SUFFIX,newsmax.in
 DOMAIN-SUFFIX,newsmaxtv.com
 DOMAIN-SUFFIX,newsnowfox.com
 DOMAIN-SUFFIX,newspeak.cc
+DOMAIN-SUFFIX,newspicks.com
 DOMAIN-SUFFIX,newsprinters.co.uk
 DOMAIN-SUFFIX,newssyndication.com
 DOMAIN-SUFFIX,newstamago.com
@@ -18121,6 +18141,7 @@ DOMAIN-SUFFIX,niconico.com
 DOMAIN-SUFFIX,nicorette.co.kr
 DOMAIN-SUFFIX,nicoseiga.jp
 DOMAIN-SUFFIX,nicovideo.jp
+DOMAIN-SUFFIX,nifty.com
 DOMAIN-SUFFIX,nighost.org
 DOMAIN-SUFFIX,night.livedoor.biz
 DOMAIN-SUFFIX,nightclub.eu
@@ -18336,6 +18357,7 @@ DOMAIN-SUFFIX,niosii.com
 DOMAIN-SUFFIX,niosii.net
 DOMAIN-SUFFIX,nipbank.ru
 DOMAIN-SUFFIX,nirsoft.net
+DOMAIN-SUFFIX,nishinippon.co.jp
 DOMAIN-SUFFIX,nishinipponbank.co.jp
 DOMAIN-SUFFIX,nist.gov
 DOMAIN-SUFFIX,nitter.cc
@@ -18837,6 +18859,7 @@ DOMAIN-SUFFIX,okcdn.ru
 DOMAIN-SUFFIX,okcoin.com
 DOMAIN-SUFFIX,okex.com
 DOMAIN-SUFFIX,okinawabank.co.jp
+DOMAIN-SUFFIX,okinawatimes.co.jp
 DOMAIN-SUFFIX,okiwine.jp
 DOMAIN-SUFFIX,okkisokuho.com
 DOMAIN-SUFFIX,okko.sport
@@ -20524,6 +20547,7 @@ DOMAIN-SUFFIX,prepsure.com
 DOMAIN-SUFFIX,presentation.new
 DOMAIN-SUFFIX,presentationzen.com
 DOMAIN-SUFFIX,president.ir
+DOMAIN-SUFFIX,president.jp
 DOMAIN-SUFFIX,press.vin
 DOMAIN-SUFFIX,pressria.ru
 DOMAIN-SUFFIX,prestige-av.com
@@ -22790,6 +22814,7 @@ DOMAIN-SUFFIX,slinginternational.com
 DOMAIN-SUFFIX,slinkset.com
 DOMAIN-SUFFIX,slobodnaevropa.mk
 DOMAIN-SUFFIX,slotbitches.com
+DOMAIN-SUFFIX,slownews.com
 DOMAIN-SUFFIX,slutclit.com
 DOMAIN-SUFFIX,slutdump.com
 DOMAIN-SUFFIX,slutload.com
@@ -22821,6 +22846,7 @@ DOMAIN-SUFFIX,smarthide.com
 DOMAIN-SUFFIX,smartmailcloud.com
 DOMAIN-SUFFIX,smartmediarep.com
 DOMAIN-SUFFIX,smartnastran.com
+DOMAIN-SUFFIX,smartnews.com
 DOMAIN-SUFFIX,smartone.com
 DOMAIN-SUFFIX,smartoneholdings.com
 DOMAIN-SUFFIX,smartonerobotics.com
@@ -24191,8 +24217,11 @@ DOMAIN-SUFFIX,thaicherry.com
 DOMAIN-SUFFIX,thaichix.com
 DOMAIN-SUFFIX,thaicn.com
 DOMAIN-SUFFIX,thaicuties.com
+DOMAIN-SUFFIX,thaiexaminer.com
 DOMAIN-SUFFIX,thaigirls.net
 DOMAIN-SUFFIX,thaigirls100.net
+DOMAIN-SUFFIX,thaipbsworld.com
+DOMAIN-SUFFIX,thaipublica.org
 DOMAIN-SUFFIX,thanksloyalty.com
 DOMAIN-SUFFIX,thawte.com
 DOMAIN-SUFFIX,thawte.de
@@ -24668,6 +24697,7 @@ DOMAIN-SUFFIX,tokenlon.im
 DOMAIN-SUFFIX,tokenplus.app
 DOMAIN-SUFFIX,tokyo-247.com
 DOMAIN-SUFFIX,tokyo-hot.com
+DOMAIN-SUFFIX,tokyo-np.co.jp
 DOMAIN-SUFFIX,tokyo-porn-tube.com
 DOMAIN-SUFFIX,tokyo-sports.co.jp
 DOMAIN-SUFFIX,tokyo-tosho.net
@@ -25259,6 +25289,7 @@ DOMAIN-SUFFIX,twyac.org
 DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,tx5254.com
 DOMAIN-SUFFIX,tx5ptbp7.com
+DOMAIN-SUFFIX,txbiz.tv-tokyo.co.jp
 DOMAIN-SUFFIX,txcloud.net
 DOMAIN-SUFFIX,txdirectv.com
 DOMAIN-SUFFIX,txmblr.com
@@ -26854,6 +26885,7 @@ DOMAIN-SUFFIX,welcomix.com
 DOMAIN-SUFFIX,weldberies.ru
 DOMAIN-SUFFIX,weldberres.ru
 DOMAIN-SUFFIX,weldberric.ru
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,wellberes.ru
 DOMAIN-SUFFIX,wellberies.ru
 DOMAIN-SUFFIX,wellfuckedwife.com
