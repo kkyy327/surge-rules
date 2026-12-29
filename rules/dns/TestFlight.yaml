@@ -1,7 +1,7 @@
 # NAME: TestFlight
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-03 04:39:50
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios_rule_script
+# UPDATED: 2026-12-29 09:47:12
 domain_set:
   - beta.apple.com
   - testflight.apple.com

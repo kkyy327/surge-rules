@@ -1,7 +1,7 @@
 # NAME: China
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-21 15:15:03
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios_rule_script
+# UPDATED: 2026-12-29 09:47:27
 no_resolve: true
 domain_set:
   - ain.bgm.tv
@@ -67,7 +67,6 @@ domain_set:
   - tiao.cjkypo.com
   - ts.thefilehosting.com
   - tv.214521.xyz
-  - umini.shujupie.com
   - update.googleapis.com
   - vip.ffzyread.com
   - vip.imgffzy.com
@@ -107,6 +106,7 @@ domain_suffix_set:
   - 0np1ydukvn.com
   - 0s73o26p67.com
   - 1.letvlive.com
+  - 100.me
   - 10010.com
   - 10010.net
   - 10029.com
@@ -116,6 +116,7 @@ domain_suffix_set:
   - 100offer.com
   - 1010-0000.com
   - 1010gamer.com
+  - 10155.com
   - 10p07v10o5.com
   - 11467.com
   - 114chn.com
@@ -189,8 +190,11 @@ domain_suffix_set:
   - 166dns.com
   - 1688.com
   - 16888.com
+  - 169ol.com
   - 16rd.com
   - 17173.com
+  - 17173cdn.com
+  - 172.com
   - 178.com
   - 178linux.com
   - 17989.com
@@ -212,7 +216,9 @@ domain_suffix_set:
   - 188.com
   - 188.net
   - 188cdn.com
+  - 189cube.com
   - 189qas.com
+  - 189smarthome.com
   - 18ebank.com
   - 18t0f515a3.com
   - 1905.com
@@ -236,6 +242,8 @@ domain_suffix_set:
   - 1to1computing.com.au
   - 1to1conference.com.au
   - 1w1w314c71.com
+  - 1y.com
+  - 1ycdn.com
   - 1zhe.com
   - 2-class.com
   - 2.letvlive.com
@@ -341,6 +349,7 @@ domain_suffix_set:
   - 360qhcdn.com
   - 360qyaq.com
   - 360safe.com
+  - 360scdn.com
   - 360shouji.com
   - 360shuke.com
   - 360sides.com
@@ -457,6 +466,7 @@ domain_suffix_set:
   - 51credit.com
   - 51cto.com
   - 51dzt.com
+  - 51epei.com
   - 51eshop.com
   - 51gaifang.com
   - 51hejia.com
@@ -470,11 +480,13 @@ domain_suffix_set:
   - 51meishu.com
   - 51miduoduo.com
   - 51nod.com
+  - 51ping.com
   - 51poweron.com
   - 51sole.com
   - 51wendang.com
   - 51xiancheng.com
   - 51yes.com
+  - 51yipei.com
   - 51ym.me
   - 5253.com
   - 52hxw.com
@@ -490,7 +502,9 @@ domain_suffix_set:
   - 55bbs.com
   - 56.com
   - 56che.com
+  - 56img.com
   - 56nb6oo06g.com
+  - 56xiniao.com
   - 57273vy9x0.com
   - 58.com
   - 5858.com
@@ -514,6 +528,7 @@ domain_suffix_set:
   - 5dgbgv941b.com
   - 5fun.com
   - 5gcdnx.com
+  - 5gxcx.net
   - 5gzm.net
   - 5ifund.com
   - 5ka30l5885.com
@@ -593,6 +608,7 @@ domain_suffix_set:
   - 8686c.com
   - 885.com
   - 88cdn.com
+  - 88cha.com
   - 8btc.com
   - 8ft6h20ivn.com
   - 8gn2i0i5fc.com
@@ -607,6 +623,7 @@ domain_suffix_set:
   - 917.com
   - 91danji.com
   - 91facts.com
+  - 91q.com
   - 91tm45tzyb.com
   - 91yunxiao.com
   - 92oz46nne1.com
@@ -625,6 +642,7 @@ domain_suffix_set:
   - 9718.com
   - 97973.com
   - 97lrf0l3xa.com
+  - 97ting.com
   - 9823f7b9o6.com
   - 99166.com
   - 994t7px765.com
@@ -641,11 +659,15 @@ domain_suffix_set:
   - 9xgame.com
   - 9xu.com
   - a-isv.org
+  - a-map.co
+  - a-map.link
+  - a-map.vip
   - a0pple.net
   - a1t2w1lzfr.com
   - a9vg.com
   - aa5d.com
   - aaagradeheadphones.com
+  - aadcloud.com
   - aamyoe.com
   - aanaan.com
   - aapl.tw
@@ -660,6 +682,7 @@ domain_suffix_set:
   - abeatsbydrdre.com
   - abercrombie.com
   - abhouses.com
+  - ac.fun
   - acadn.com
   - accessibility-union.com
   - accessibility-union.net
@@ -674,6 +697,7 @@ domain_suffix_set:
   - acctdns.net
   - acetaffy.club
   - acfun.com
+  - acfun.net
   - acfun.tv
   - acfunchina.com
   - acfunchina.net
@@ -682,12 +706,15 @@ domain_suffix_set:
   - acguxhda.com
   - acgvideo.com
   - acloudbaas.com
+  - acloudrender.com
   - acm.org
   - acoloo.com
   - acplay.net
   - acs.org
+  - activity-wbsj.com
   - acwing.com
   - ad-diamond.com
+  - adbkwai.com
   - addpcn.com
   - adhimalayandi.com
   - adigifactory.com
@@ -701,7 +728,12 @@ domain_suffix_set:
   - adukwai.com
   - aduspot.com
   - adxvip.com
+  - ae-rus.net
   - aeasyshop.com
+  - aedns.ru
+  - aeplatform.ru
+  - aestatic.net
+  - afdian.com
   - afdian.net
   - afdiancdn.com
   - afp.adchina.com
@@ -732,6 +764,7 @@ domain_suffix_set:
   - aifcdn.com
   - aiganggu.com
   - aigclsp.com
+  - aihst8.com
   - aiketour.com
   - aikeu.com
   - aikgmgre.com
@@ -746,7 +779,38 @@ domain_suffix_set:
   - air-matters.com
   - air-matters.io
   - airchangan.com
+  - airchina.ae
+  - airchina.at
+  - airchina.ca
+  - airchina.ch
+  - airchina.co.id
+  - airchina.co.in
+  - airchina.co.th
+  - airchina.co.uk
+  - airchina.com
+  - airchina.com.au
+  - airchina.com.br
+  - airchina.com.my
+  - airchina.com.ph
+  - airchina.com.tw
+  - airchina.de
+  - airchina.dk
+  - airchina.es
+  - airchina.fr
+  - airchina.gr
+  - airchina.hk
+  - airchina.hu
+  - airchina.it
+  - airchina.jp
+  - airchina.kr
+  - airchina.nz
+  - airchina.se
+  - airchina.sg
+  - airchina.us
+  - airchina.vn
   - airchinacargo.com
+  - airchinagroup.com
+  - airchinalimited.com
   - airguilin.com
   - airmay.com
   - airport.brussels
@@ -771,6 +835,7 @@ domain_suffix_set:
   - aizhan.com
   - aizools.com
   - ajhimalayanqf.com
+  - ajkimg.com
   - ajkinclude.com
   - ajtalk.com
   - ajzq.com
@@ -782,6 +847,7 @@ domain_suffix_set:
   - aldwx.com
   - aleenote.com
   - ali-expo.com
+  - ali-health.com
   - ali213.net
   - aliapp-inc.com
   - aliapp.com
@@ -800,14 +866,18 @@ domain_suffix_set:
   - alibabacloud.com.my
   - alibabacloud.com.sg
   - alibabacloud.com.tw
+  - alibabacloudsso.com
   - alibabacorp.com
   - alibabadesign-enable.com
   - alibabadesign.com
   - alibabadns.com
   - alibabadoctor.com
+  - alibabafonts.com
+  - alibabafoundation.com
   - alibabafuturehotel.com
   - alibabagroup.com
   - alibabainno.com
+  - alibabapictures.com
   - alibabaplanet.com
   - alibabastars.com
   - alibabatech.org
@@ -833,9 +903,11 @@ domain_suffix_set:
   - alidns.com
   - alidns.net
   - alidz.net
+  - aliexpress-media.com
   - aliexpress.com
   - aliexpress.ru
   - alifanyi.com
+  - aligames.com
   - aligaofang.com
   - aligenie.com
   - aligfcc.com
@@ -843,6 +915,7 @@ domain_suffix_set:
   - aligfwaf.com
   - alihealth.hk
   - alihealth.net
+  - alihive.com
   - aliimg.com
   - aliiotapp.com
   - alikmd.com
@@ -892,6 +965,7 @@ domain_suffix_set:
   - alivecdn.com
   - aliway.com
   - aliwork.com
+  - aliwx.net
   - alixiaomi.com
   - alixiaoyouhui.com
   - alixueyuan.net
@@ -938,12 +1012,14 @@ domain_suffix_set:
   - aliyunddos1028.com
   - aliyunddos1029.com
   - aliyunddos1030.com
+  - aliyundrive.cloud
   - aliyundrive.com
   - aliyundrive.net
   - aliyunduncc.com
   - aliyundunddos.com
   - aliyundunwaf.com
   - aliyunedu.net
+  - aliyunfile.com
   - aliyunga.com
   - aliyunga0004.com
   - aliyunga0005.com
@@ -1000,6 +1076,7 @@ domain_suffix_set:
   - aliyungrtn.com
   - aliyunidaas.com
   - aliyuniot.com
+  - aliyunpds.com
   - aliyunrtc.com
   - aliyunvpc.com
   - aliyunwaf.com
@@ -1010,13 +1087,16 @@ domain_suffix_set:
   - alpharatio.cc
   - alphassl.com
   - amap.com
+  - amap.net
   - amapauto.com
   - amd.com
   - amemv.com
+  - amemv.net
   - amhimalayanet.com
   - ams-aigc.com
   - ams.org
   - amzqazc.com
+  - anav.com
   - andfx.net
   - androidga.com
   - anfensi.com
@@ -1029,6 +1109,7 @@ domain_suffix_set:
   - anjukestatic.com
   - annstores.net
   - annualreviews.org
+  - anquan
   - anquan.org
   - anquanke.com
   - anruan.com
@@ -1038,6 +1119,7 @@ domain_suffix_set:
   - antgroup.com
   - anthelion.me
   - anticheatexpert.com
+  - antpcdn.com
   - antutu.com
   - anxia.com
   - anxin.link
@@ -1432,6 +1514,7 @@ domain_suffix_set:
   - asdlkjf.com
   - ashgdf.com
   - asiancinema.me
+  - askdiandian.com
   - asm.org
   - asme.org
   - aspqypmw.com
@@ -1464,6 +1547,10 @@ domain_suffix_set:
   - avgv.cc
   - avicsec.com
   - avistaz.to
+  - awemeughun.com
+  - awemeuglang.com
+  - awemeugsoul.com
+  - awemeugwave.com
   - awesome-hd.me
   - ax8dm212f0.com
   - axhimalayancc.com
@@ -1473,6 +1560,7 @@ domain_suffix_set:
   - azmtszpk.com
   - b1cjcgy8s2.com
   - b23.tv
+  - b2bgo.com
   - b2byao.com
   - b3log.org
   - b55weik1d4.com
@@ -1487,6 +1575,7 @@ domain_suffix_set:
   - baetyl.tech
   - bag-glasses1.com
   - baicdnx.com
+  - baidu
   - baidu-bank.com
   - baidu-cdn.com
   - baidu-cdn.net
@@ -1913,6 +2002,7 @@ domain_suffix_set:
   - bilicdn3.com
   - bilicdn4.com
   - bilicdn5.com
+  - bilicomic.com
   - bilicomics.com
   - biligame.co
   - biligame.com
@@ -1926,6 +2016,7 @@ domain_suffix_set:
   - bilivideo.net
   - binaryai.net
   - binaryai.tech
+  - binglianhuajianzhan.com
   - bio-equip.com
   - bio360.net
   - bio4p.com
@@ -1996,6 +2087,7 @@ domain_suffix_set:
   - bossae.com
   - bosszhipin.com
   - box-anchor.com
+  - boxdouyin.com
   - boxiaole.com
   - bqqpx.com
   - braeburncapital.com
@@ -2157,6 +2249,7 @@ domain_suffix_set:
   - ccnew.com
   - cctalk.com
   - cctv.com
+  - cctv4g.com
   - cctvpic.com
   - cczq.com
   - cczq.net
@@ -2190,11 +2283,15 @@ domain_suffix_set:
   - cdngtm.com
   - cdnhub.net
   - cdnhwc1.com
+  - cdnhwc10.com
   - cdnhwc2.com
   - cdnhwc3.com
+  - cdnhwc4.com
   - cdnhwc5.com
   - cdnhwc6.com
   - cdnhwc7.com
+  - cdnhwc8.com
+  - cdnhwc9.com
   - cdnhwcajk17.com
   - cdnhwcatq08.com
   - cdnhwcbni108.com
@@ -2243,6 +2340,7 @@ domain_suffix_set:
   - cdnhwczth23.com
   - cdnhwcztu09.com
   - cdnhwczxh101.com
+  - cdnmg.com
   - cdnoutcheck.com
   - cdntip.com
   - cdntipbak.com
@@ -2289,12 +2387,18 @@ domain_suffix_set:
   - changba.com
   - changdunovel.com
   - changyan.com
+  - changyou.com
   - chaojituzi.net
   - chaoxing.cc
   - chaoxing.com
   - chaoxingv.com
   - chashebao.com
+  - chaspark.com
+  - chatdrama.net
   - chatnos.com
+  - chatqidian.net
+  - chatwrite.net
+  - chatxiaoxiang.com
   - chazhengla.com
   - che168.com
   - cheap-beats-by-dre.net
@@ -2378,6 +2482,7 @@ domain_suffix_set:
   - chinamobileltd.com
   - chinanetcenter.com
   - chinanews.com
+  - chinaott.com
   - chinapay.com
   - chinapp.net
   - chinapubmed.net
@@ -2388,6 +2493,7 @@ domain_suffix_set:
   - chinatechinsights.com
   - chinatelecom-h.com
   - chinatelecomglobal.com
+  - chinatelecomhk.com
   - chinatranslation.net
   - chinaunicom.com
   - chinaunicom.com.hk
@@ -2591,10 +2697,13 @@ domain_suffix_set:
   - cmf.ltd
   - cmfchina.com
   - cmfu.com
+  - cmgadx.com
   - cmgdb.com
   - cmhalq.com
   - cmicapm.com
   - cmpassport.com
+  - cmpay.com
+  - cmread.com
   - cn
   - cn88.net
   - cnanzhi.com
@@ -2660,6 +2769,7 @@ domain_suffix_set:
   - colinker.com
   - coloros.com
   - com-hs-hkdy.com
+  - combofin.com
   - comicat.org
   - computeinit.com
   - comsazms.com
@@ -2667,6 +2777,7 @@ domain_suffix_set:
   - concertos.live
   - content4ads.com
   - contentchina.com
+  - cookicut.com
   - coolapk.com
   - coolapkmarket.com
   - coolapkmarket.net
@@ -2759,6 +2870,8 @@ domain_suffix_set:
   - ctrip.sg
   - ctripbiz.com
   - ctripbuy.hk
+  - ctripgslb.com
+  - ctripgslb.net
   - ctripteam.com
   - ctsbw.com
   - ctsec.com
@@ -2774,7 +2887,10 @@ domain_suffix_set:
   - cu5gaia.com
   - cubead.com
   - cuffiesaldi.com
+  - cuguplus.com
   - cunhao.net
+  - cuniq.com
+  - cuniq.sg
   - cups.org
   - cusdvs.com
   - custom-iphonecase.com
@@ -2795,6 +2911,7 @@ domain_suffix_set:
   - cxgaugrv.com
   - cxyfjd.com
   - cxyule.com
+  - cy.com
   - cyagen.com
   - cybermondaybeats4sale.com
   - cybtc.com
@@ -2828,6 +2945,7 @@ domain_suffix_set:
   - danji6.com
   - danjuanfunds.com
   - danmarkbeatsbydrdre.com
+  - danniao.com
   - dao123.com
   - daocloud.io
   - daojia-inc.com
@@ -2855,6 +2973,7 @@ domain_suffix_set:
   - dbankcdn.com
   - dbankcloud.asia
   - dbankcloud.com
+  - dbankcloud.ru
   - dbankedge.asia
   - dbankedge.net
   - dbmeta.net
@@ -2876,13 +2995,21 @@ domain_suffix_set:
   - dcloudvod.net
   - dct-cloud.com
   - dctbeatsbydre.com
+  - dd-advisor.com
   - dd373.com
   - ddchong.com
+  - ddcorp.net
+  - ddfresh.net
+  - ddimg.mobi
   - ddimg.net
   - ddiqbh.com
+  - ddmaicai.net
+  - ddmc.mobi
   - ddmogo.com
   - ddooo.com
   - ddurl.to
+  - dduser.mobi
+  - ddxq.mobi
   - de-tencentclb.cloud
   - de-tencentclb.com
   - de-tencentclb.net
@@ -2925,9 +3052,11 @@ domain_suffix_set:
   - diandao.org
   - diandian.com
   - diandianchong.com
+  - diandianlife.top
   - diandianqi.com
   - dianping.com
   - dianwannan.com
+  - dianwoda.com
   - dicmusic.club
   - dida365.com
   - didi-food.com
@@ -2953,6 +3082,7 @@ domain_suffix_set:
   - dingtalk.com
   - dingtalk.net
   - dingtalkapps.com
+  - dingtalkcloud.com
   - dingwei.link
   - dingxiang-inc.com
   - diopic.net
@@ -2964,6 +3094,7 @@ domain_suffix_set:
   - discuz.com
   - discuz.net
   - discuz.org
+  - dishu3.com
   - diskstation.me
   - ditianshanhe.com
   - diyiyou.com
@@ -3065,7 +3196,9 @@ domain_suffix_set:
   - dongguantoday.com
   - dongting.com
   - dopa.com
+  - doservice.com
   - dot-mac.de
+  - dot.pub
   - doticloud.com
   - dotmac.de
   - dotwe.org
@@ -3076,8 +3209,14 @@ domain_suffix_set:
   - doutianshequ.com
   - douxie.com
   - douyin.com
+  - douyinact.com
+  - douyinact.net
   - douyincdn.com
+  - douyinec.com
+  - douyinfe.com
   - douyinliving.com
+  - douyinmusicpromotion.com
+  - douyinpay.com
   - douyinpic.com
   - douyinstatic.com
   - douyinvideo.com
@@ -3160,6 +3299,7 @@ domain_suffix_set:
   - dtsell.com
   - dtstatic.com
   - du-xiaomai.com
+  - duanqu.com
   - duapp-preview.com
   - duapp.com
   - duapp.net
@@ -3177,6 +3317,7 @@ domain_suffix_set:
   - duokanbox.com
   - duolabao.com
   - duomai.com
+  - duoshan.com
   - duoshuo.com
   - duote.com
   - duowan.com
@@ -3184,6 +3325,11 @@ domain_suffix_set:
   - dusdn.net
   - dushifen.com
   - duxiaomai.net
+  - duxiaoman-int.com
+  - duxiaoman.com
+  - duxiaomanfintech.com
+  - duxiaomanfund.com
+  - duxiaomantech.com
   - duxiu.com
   - duxuetang.com
   - dvdstudiopro.biz
@@ -3196,6 +3342,15 @@ domain_suffix_set:
   - dwion.com
   - dwstatic.com
   - dxdhd.com
+  - dxm-cdn.com
+  - dxm-int.com
+  - dxmbaoxian.com
+  - dxmjinr.com
+  - dxmlcf.com
+  - dxmlcfintech.com
+  - dxmpay.com
+  - dxmstatic.com
+  - dxmyqh.com
   - dxpmedia.com
   - dxycdn.com
   - dxzq.net
@@ -3259,6 +3414,7 @@ domain_suffix_set:
   - ecp-cloud.com
   - ecp-cloud.net
   - ectencent.com
+  - ecukwai.com
   - eczuafam.com
   - edcfda.com
   - edgefn.net
@@ -3293,6 +3449,7 @@ domain_suffix_set:
   - edgesrv.com
   - edu-research.org
   - edu4399.com
+  - eduapaashwc.com
   - eduei.com
   - edulivevideo.com
   - eedzvv.com
@@ -3398,7 +3555,6 @@ domain_suffix_set:
   - ewsdxc.com
   - ewtp.com
   - ewtp.org
-  - ex.puata.info
   - excelhome.net
   - exgpykzm.com
   - exmailgz.com
@@ -3434,6 +3590,7 @@ domain_suffix_set:
   - fanli.com
   - fanqienovel.com
   - fanxian.com
+  - fanxingliveshow.com
   - fast666ioceywit93h8a.com
   - fastapi.net
   - fastcdn.com
@@ -3441,6 +3598,7 @@ domain_suffix_set:
   - fastidea.me
   - fatfreader.com
   - fbank.com
+  - fcapp.run
   - fdcyun.com
   - fdh6up750n.com
   - fe-cdn.huami.com
@@ -3463,6 +3621,7 @@ domain_suffix_set:
   - fengimg.com
   - fengkongcloud.com
   - fengniao.com
+  - fengniaojipei.net
   - fengxian110.com
   - fenxi.com
   - fetion-portal.com
@@ -3492,6 +3651,7 @@ domain_suffix_set:
   - fliggy.com
   - fliggy.hk
   - flxdns.com
+  - fly-airchina.com
   - flycua.com
   - flyert.com
   - flzhan.com
@@ -3522,6 +3682,7 @@ domain_suffix_set:
   - freebuf.com
   - fresh-ideas.cc
   - freshhema.com
+  - freshippo.com
   - frishoes.com
   - frontjs.com
   - frontwize.com
@@ -3537,6 +3698,7 @@ domain_suffix_set:
   - fugetech.com
   - fun.tv
   - funcdn.com
+  - functiongraph.run
   - fundaiphone5s.com
   - funnycore.com
   - funshion.com
@@ -4270,6 +4432,7 @@ domain_suffix_set:
   - hbjia.net
   - hbooker.com
   - hc-cdn.com
+  - hc-sre.com
   - hczq.com
   - hd-space.org
   - hd4.xyz
@@ -4340,6 +4503,7 @@ domain_suffix_set:
   - hfeec-tencentclb.net
   - hfeec-tencentclb.work
   - hftfund.com
+  - hfx.net
   - hgfdrf.com
   - hgyrnk.com
   - hhtravel.com
@@ -4359,6 +4523,7 @@ domain_suffix_set:
   - hiido.com
   - hikunpeng.com
   - hikunpeng.net
+  - hima.auto
   - himoral.com
   - himorale.com
   - hipaa6020.com
@@ -4442,6 +4607,8 @@ domain_suffix_set:
   - huaweicloud-dns.com
   - huaweicloud-dns.net
   - huaweicloud-dns.org
+  - huaweicloud-idme.com
+  - huaweicloud-koophone.com
   - huaweicloud-smn.com
   - huaweicloud-smn.net
   - huaweicloud.com
@@ -4456,6 +4623,7 @@ domain_suffix_set:
   - huaweils.com
   - huaweimarine.com
   - huaweimarketplace.com
+  - huaweioneaccess.com
   - huaweirtc.com
   - huaweisafedns.com
   - huaweishop.net
@@ -4484,10 +4652,21 @@ domain_suffix_set:
   - huochepiao.com
   - huocheso.com
   - huoshan.com
+  - huoshancdn.com
+  - huoshangroup.com
+  - huoshanimg.com
+  - huoshanlive.com
+  - huoshanparty.com
   - huoshanstatic.com
+  - huoshante8.com
+  - huoshanvideo.net
+  - huoshanvod.com
+  - huoshanxiaoshipin.net
   - huoshanzhibo.com
+  - huoshanzhibo.net
   - huoxing.com
   - huoyanyunying.com
+  - hupan.com
   - hupu.com
   - hupucdn.com
   - huxiu.com
@@ -4495,6 +4674,7 @@ domain_suffix_set:
   - huya.com
   - huyaos.com
   - hwad.net
+  - hwastro.com
   - hwccpc.com
   - hwcdnsre.com
   - hwcloudlive.com
@@ -4506,6 +4686,7 @@ domain_suffix_set:
   - hwclouds.org
   - hwcloudsite.com
   - hwcloudvis.com
+  - hweventgrid.com
   - hwgis.com
   - hwht.com
   - hwlchain.com
@@ -4517,8 +4698,7 @@ domain_suffix_set:
   - hxcdn.net
   - hxfy888.com
   - hxsd.com
-  - hz.pre.tbusergw.taobao.net
-  - hz.tbusergw.taobao.net
+  - hypercachenode.com
   - hzchengdun.com
   - hzchengdun.net
   - hzec-tencentclb.cloud
@@ -4547,6 +4727,7 @@ domain_suffix_set:
   - ibidian.com
   - ibkstore.com
   - ibmcampus.com
+  - ibobscs.com
   - ibook.co.nz
   - ibook.com
   - ibook.eu
@@ -4654,6 +4835,7 @@ domain_suffix_set:
   - icloudpay.net
   - icloudsecure.net
   - icloudsetup.com
+  - icntvcdn.com
   - icomuimi.com
   - icourse163.com
   - icourse163.org
@@ -4669,6 +4851,10 @@ domain_suffix_set:
   - idcquan.com
   - idnscloud.com
   - idongdong.com
+  - idonguapi.com
+  - idouyinliving.com
+  - idouyinpic.com
+  - idouyinstatic.com
   - idouyinvod.com
   - idqqimg.com
   - ids-apple.com
@@ -4678,10 +4864,13 @@ domain_suffix_set:
   - iemouepk.com
   - ieqkypcq.com
   - iesdouyin.com
+  - iesdouyin.net
+  - ieshuodong.net
   - ifanr.com
   - ifanr.in
   - ifanrusercontent.com
   - ifanrx.com
+  - ifdian.net
   - ifeng.com
   - ifengimg.com
   - ifengweekly.com
@@ -4699,7 +4888,12 @@ domain_suffix_set:
   - ihappystudio.com
   - ihappystudio.net
   - iheima.com
+  - ihst8.com
   - ihuman.com
+  - ihuoshanimg.com
+  - ihuoshanlive.com
+  - ihuoshanstatic.com
+  - ihuoshanvod.com
   - ihykb.com
   - iirpwigs.com
   - ijiandao.com
@@ -4736,6 +4930,7 @@ domain_suffix_set:
   - imacsources.com
   - imagefuture101.com
   - images-amazon.com
+  - imaicai.mobi
   - imcapptest.com
   - imcq.net
   - imedao.com
@@ -4761,6 +4956,7 @@ domain_suffix_set:
   - in-tencentclb.net
   - in-tencentclb.work
   - in.th
+  - inanguapi.com
   - incentivetravelgifts.com
   - incopat.com
   - indiaipad.com
@@ -4919,6 +5115,7 @@ domain_suffix_set:
   - ischool.com
   - isd.com
   - ishumei.com
+  - ishuqi.com
   - islamiccenterofnewlondon.com
   - isnssdk.com
   - ispqcloud.com
@@ -4986,6 +5183,7 @@ domain_suffix_set:
   - ixdzs.com
   - ixgvideo.com
   - ixigua.com
+  - ixiguapi.com
   - ixiguavideo.com
   - ixzgkzps.com
   - iyingdi.com
@@ -5055,6 +5253,7 @@ domain_suffix_set:
   - jd.ru
   - jd.shop
   - jdair.net
+  - jdallianz.com
   - jdbusiness.com
   - jdcache.com
   - jdcdn.com
@@ -5096,6 +5295,7 @@ domain_suffix_set:
   - jddapeigou.com
   - jddebug.com
   - jddglobal.com
+  - jddj.com
   - jddtv.com
   - jdemall.com
   - jdfeijing.com
@@ -5105,6 +5305,7 @@ domain_suffix_set:
   - jdgslb.com
   - jdgslb.net
   - jdh.com
+  - jdindustry.com
   - jdjinrong.com
   - jdl.com
   - jdpay.com
@@ -5149,11 +5350,13 @@ domain_suffix_set:
   - jikexueyuan.com
   - jikipedia.com
   - jindidata.com
+  - jingbantong.com
   - jingdong.com
   - jingdongjinrong.com
   - jinglingbiaozhu.com
   - jingpinhui.com
   - jingxi.com
+  - jingxiaoling.com
   - jinianbi.com
   - jinrishici.com
   - jinrongren.net
@@ -5193,10 +5396,13 @@ domain_suffix_set:
   - jomocdn.net
   - jomodns.com
   - jomodns.net
+  - jomoxc.com
   - joox.com
+  - joyai.com
   - joybuy.com
   - joybuy.es
   - joyhd.net
+  - joying.com
   - joyworkshop.com
   - jp-tencentclb.cloud
   - jp-tencentclb.com
@@ -5237,7 +5443,6 @@ domain_suffix_set:
   - jyimg.com
   - jzfz.net
   - jzsec.com
-  - k.sohu
   - k366.com
   - k8azeicxy4idx.com
   - kada.com
@@ -5259,7 +5464,9 @@ domain_suffix_set:
   - kanyouxi.tv
   - kanzhun.com
   - kaola.com
+  - kaolacdn.com
   - kaopu001.com
+  - kaoshibao.com
   - karagarga.in
   - karger.com
   - kaspersky-labs.com
@@ -5295,6 +5502,7 @@ domain_suffix_set:
   - knewone.com
   - koagzrxt.com
   - kobbeatssbydredk.com
+  - komect.com
   - kongfz.com
   - koocdn.com
   - koodomobile.ca
@@ -5341,6 +5549,7 @@ domain_suffix_set:
   - ksyungslb.com
   - kting.info
   - ktovztie.com
+  - ktv.com
   - ku6.com
   - ku6cdn.com
   - ku6img.com
@@ -5376,7 +5585,18 @@ domain_suffix_set:
   - kuaizhaogong.com
   - kuangxiangit.com
   - kuche.com
+  - kugoo.com
   - kugou.com
+  - kugou.net
+  - kugouaudio.com
+  - kugouipv6.com
+  - kugoukid.com
+  - kugouliveshow.com
+  - kugouringtone.com
+  - kugousenior.com
+  - kugoustore.com
+  - kugouvoice.com
+  - kugouyouth.com
   - kuhimalayandp.com
   - kuku123.com
   - kuledushu.com
@@ -5434,11 +5654,13 @@ domain_suffix_set:
   - kwairpoewaum3s9z41.com
   - kwairr9aw56vso581r.com
   - kwaisczway7r4tz7m8.com
+  - kwaishop.com
   - kwaishouapp.com
   - kwaishouapp.net
   - kwaitalk.com
   - kwaitv.com
   - kwaiww7t3qi8x217.com
+  - kwaixiaodian.com
   - kwaiying.com
   - kwaiymx64war5a7f.com
   - kwaizt.com
@@ -5454,6 +5676,7 @@ domain_suffix_set:
   - lahuashanbx.com
   - laiqukankan.com
   - laiwang.com
+  - laiyagushi.com
   - lancdn.com
   - landian.vip
   - landiannews.com
@@ -5521,6 +5744,7 @@ domain_suffix_set:
   - letvcdn.com
   - letvcloud.com
   - letvimg.com
+  - levelinfinite.com
   - lexiang-app.com
   - lexiang-asset.com
   - lexiang-asset.net
@@ -5547,6 +5771,7 @@ domain_suffix_set:
   - lietou-static.com
   - lietou.com
   - lieyunwang.com
+  - lifexue.com
   - liffmp.com
   - light-cos.com
   - lightalk.com
@@ -5561,6 +5786,7 @@ domain_suffix_set:
   - lingkou.com
   - linglonglife.com
   - lingshoujia.com
+  - lingxigames.com
   - linkdesign.tech
   - linkvans.com
   - linsn.com
@@ -5623,6 +5849,7 @@ domain_suffix_set:
   - lufax.com
   - lufaxcdn.com
   - lufunds.com
+  - lujincaifu.com
   - lunwengo.net
   - luohanacademy.com
   - luojilab.com
@@ -5650,10 +5877,12 @@ domain_suffix_set:
   - lxjapp.com
   - lxway.com
   - ly.com
+  - lydaas.com
+  - lydaas.net
+  - lydass.net
   - lyzsxx.com
   - lztr.me
   - m-team.cc
-  - m.sohu
   - m1.run
   - m3-cloud.com
   - m3mk7nyo17.com
@@ -5736,6 +5965,7 @@ domain_suffix_set:
   - manhuatai.com
   - manmanbuy.com
   - manmankan.com
+  - maoer.com
   - maoercdn.com
   - maoyan.com
   - maoyun.com
@@ -5745,6 +5975,7 @@ domain_suffix_set:
   - map-tencent.com
   - mapbar.com
   - maplecheck.tech
+  - mappcloud.com
   - marvelunlimitedresources.com
   - material.istreamsche.com
   - matocloud.com
@@ -5814,6 +6045,7 @@ domain_suffix_set:
   - mi-cdn.com
   - mi-customer.com
   - mi-dun.com
+  - mi-fds.com
   - mi-idc.com
   - mi-img.com
   - mi-img1.com
@@ -5823,8 +6055,10 @@ domain_suffix_set:
   - mi-img5.com
   - mi-static.com
   - mi.com
+  - mi.中国
   - mi0.cc
   - mi1.cc
+  - miaibox.com
   - miaobolive.com
   - miaomiaoz.com
   - miaomiaozhe.com
@@ -5845,6 +6079,7 @@ domain_suffix_set:
   - migames.com
   - migucloud.com
   - migufm.com
+  - migufun.com
   - migugk.com
   - migutv.com
   - miguvideo.com
@@ -5887,6 +6122,7 @@ domain_suffix_set:
   - mirrors.yun-idc.com
   - misrm.com
   - misrm.net
+  - missevan.com
   - missjia.net
   - mitalk.com
   - mitpgxvm.com
@@ -5913,6 +6149,11 @@ domain_suffix_set:
   - mmqidian.com
   - mmstat.com
   - mnbvtgv.com
+  - mnc000.mcc460.pub.3gppnetwork.org
+  - mnc002.mcc460.pub.3gppnetwork.org
+  - mnc004.mcc460.pub.3gppnetwork.org
+  - mnc007.mcc460.pub.3gppnetwork.org
+  - mnc011.mcc460.pub.3gppnetwork.org
   - mndqlib.net
   - mob.com
   - mobike.com
@@ -5920,6 +6161,8 @@ domain_suffix_set:
   - mobilemgr-global.com
   - mobilemgr-global.net
   - mobmore.com
+  - modelarts-infer.com
+  - modelarts-maas.com
   - moecat.best
   - mofang.com
   - mofazhu.com
@@ -5934,6 +6177,7 @@ domain_suffix_set:
   - moji.com
   - mojichina.com
   - mojidict.com
+  - mojidoc.com
   - mok8uptsmk19.com
   - mokahr.com
   - moke.com
@@ -6088,6 +6332,9 @@ domain_suffix_set:
   - myds.me
   - myelasticsearch.com
   - myferrariheadphones.com
+  - myhuaweicloud-custom.com
+  - myhuaweicloud-koodrive.com
+  - myhuaweicloud-obs.com
   - myhuaweicloud.com
   - myhwcdn.com
   - myhwcloudlive.com
@@ -6125,6 +6372,7 @@ domain_suffix_set:
   - nagcloudcs.com
   - naixuecha.com
   - namemybeats.com
+  - namiso.com
   - nanyangpt.com
   - natgmj.com
   - nattest-china.com
@@ -6167,6 +6415,7 @@ domain_suffix_set:
   - newmonst1erbeatsto1re.com
   - newmonsterbeatsheadphones.com
   - newschristmasshopping.com
+  - newstjk.com
   - newton.com
   - newupbank.com
   - newvr.com
@@ -6176,6 +6425,7 @@ domain_suffix_set:
   - next.com
   - nextplayground.com
   - nextstudios.com
+  - nextvid.net
   - nextworkshop.net
   - nffund.com
   - nflhotsalejerseys.com
@@ -6192,6 +6442,7 @@ domain_suffix_set:
   - nicesshop.net
   - nidiandaojia.com
   - nihaoafrica.org
+  - nikke-en.com
   - nim-lang-cn.org
   - niuclass.net
   - nj-tencentclb.cloud
@@ -6220,6 +6471,7 @@ domain_suffix_set:
   - nowscore.com
   - noxnny.com
   - npmmirror.com
+  - npsv6.com
   - npupt.com
   - nqiief.com
   - nqmoui.com
@@ -6304,6 +6556,7 @@ domain_suffix_set:
   - onyy255q8c.com
   - oortos.tech
   - opdown.com
+  - open-douyin.com
   - open.cd
   - openapp.run
   - opencloudos.tech
@@ -6420,6 +6673,7 @@ domain_suffix_set:
   - p4ws8zptrrdc6.com
   - p4wtpoqzihi8v.com
   - p5w.net
+  - pacfc.com
   - pag.art
   - pagedoo.com
   - pagescube.com
@@ -6436,6 +6690,7 @@ domain_suffix_set:
   - pascherbeatsmonster.com
   - passthepopcorn.me
   - paulsimon-music.com
+  - paydxm.com
   - paypal-mktg.com
   - paypal.com
   - paypal.me
@@ -6446,7 +6701,10 @@ domain_suffix_set:
   - pcmgr-global.com
   - pcmgr-global.net
   - pcpop.com
+  - pddcdn.com
+  - pddim.com
   - pddpic.com
+  - pddugc.com
   - pdm.tech
   - peccn.com
   - peijian.com
@@ -6457,6 +6715,8 @@ domain_suffix_set:
   - pepsitmall.com
   - perfectkickz.net
   - personeelsland.com
+  - petalmail.com
+  - petalmaps.com
   - pftianshanno.com
   - pgdjz.com
   - pgdjz.fun
@@ -6466,6 +6726,7 @@ domain_suffix_set:
   - pgzs.com
   - pharmacodia.com
   - philanthropy.xin
+  - phoenixmiles.com
   - phpcomposer.com
   - phpweblog.net
   - phpwind.com
@@ -6495,6 +6756,7 @@ domain_suffix_set:
   - pkulaw.com
   - placehold.co
   - playbattleaces.com
+  - playcool.com
   - playdisorder.com
   - plusrtc.com
   - pmallstore.com
@@ -6520,6 +6782,7 @@ domain_suffix_set:
   - powpegxw.com
   - ppcwzebv.com
   - pphimalayanrt.com
+  - ppkankan01.com
   - pplive.com
   - pps.tv
   - ppsimg.com
@@ -6548,6 +6811,7 @@ domain_suffix_set:
   - pts-ai-texture.com
   - pts.games
   - ptsbao.club
+  - puata.info
   - pubbcsapp.com
   - pubghelper.com
   - pubgtool.com
@@ -6583,6 +6847,7 @@ domain_suffix_set:
   - qcloud.la
   - qcloudapps.com
   - qcloudcdn.com
+  - qcloudcdn.中国
   - qcloudcdnsrc.com
   - qcloudcjgj.com
   - qcloudclass.com
@@ -6677,6 +6942,8 @@ domain_suffix_set:
   - qiejingsu.com
   - qieracing.com
   - qifeiye.com
+  - qifu.com
+  - qifu.tech
   - qihoo.com
   - qihoo.net
   - qihu-lb.com
@@ -6732,6 +6999,7 @@ domain_suffix_set:
   - qiniuqcdn.com
   - qiniurs.com
   - qiniutek.com
+  - qishui.com
   - qiumibao.com
   - qiuwen.wiki
   - qixayrvo.com
@@ -6765,6 +7033,7 @@ domain_suffix_set:
   - qnydns.net
   - qplus.com
   - qplusstatic.com
+  - qpmcn.com
   - qpmwg68cre9pci.com
   - qq.cn.com
   - qq.com
@@ -6774,6 +7043,7 @@ domain_suffix_set:
   - qq.wang
   - qq.xn--fiqs8s
   - qq.zone
+  - qq.中国
   - qq163.com
   - qq163.net
   - qq3xkm64kavh.com
@@ -6801,6 +7071,7 @@ domain_suffix_set:
   - qqmail.com
   - qqmapyx.com
   - qqmra.com
+  - qqmusic.com
   - qqmusic.store
   - qqnaozhong.com
   - qqopenapp.com
@@ -6817,6 +7088,7 @@ domain_suffix_set:
   - qqwewew.com
   - qqwiki.com
   - qqwinner.com
+  - qq邮箱.中国
   - qrobot.com
   - qsb.browser.miui.srv
   - qschou.com
@@ -6855,7 +7127,9 @@ domain_suffix_set:
   - quicktime.eu
   - quicktime.net
   - quicktime.tv
+  - qunaer.com
   - qunar.com
+  - qunarcdn.com
   - qunarzz.com
   - qunjielong.com
   - quqxphdm.com
@@ -6937,6 +7211,9 @@ domain_suffix_set:
   - realmemobile.com
   - realmofswords.com
   - redacted.ch
+  - rednote.com
+  - rednote.com.my
+  - rednotecdn.com
   - reform-apple.com
   - renren-inc.com
   - renren.com
@@ -6961,6 +7238,7 @@ domain_suffix_set:
   - rkrcemei.com
   - rmall-solution.com
   - rmwxgame.com
+  - rnote.com
   - ro8qwpaikd4kx.com
   - rocketmq.cloud
   - rockyenglish.com
@@ -6969,6 +7247,7 @@ domain_suffix_set:
   - rong360.com
   - rongechain.com
   - ronghub.com
+  - rongshuxia.com
   - rootjl.com
   - rosoyp.com
   - rotiyfhp.com
@@ -6986,6 +7265,8 @@ domain_suffix_set:
   - ruby-china.org
   - rubyconfchina.org
   - ruguoapp.com
+  - rumt-sg.com
+  - rumt-us.com
   - rumt-zh.com
   - runoob.com
   - runsheng.com
@@ -7034,6 +7315,7 @@ domain_suffix_set:
   - saolife.com
   - saoztfii.com
   - saraba1st.com
+  - saxyit.com
   - saxysec.com
   - sbhimalayanml.com
   - sbsjk.com
@@ -7185,6 +7467,7 @@ domain_suffix_set:
   - sf-cityrush.com
   - sf-express.com
   - sf-financial.com
+  - sf-international.com
   - sf-intra-city.com
   - sf-jf.com
   - sf-saas.com
@@ -7204,6 +7487,7 @@ domain_suffix_set:
   - sgrastudio.com
   - sgrsvakz.com
   - sgsic.com
+  - sgtmos.com
   - sgyeyou.com
   - sgyouxi.com
   - sh-tencentclb.cloud
@@ -7233,6 +7517,7 @@ domain_suffix_set:
   - sheec-tencentclb.com
   - sheec-tencentclb.net
   - sheec-tencentclb.work
+  - shejijia.com
   - shelter-china.com
   - shelterdome.net
   - shengdaosoft.com
@@ -7271,18 +7556,24 @@ domain_suffix_set:
   - shopmonsterbeats.com
   - shopping-days.net
   - shoppinguheadphones.com
+  - shouji
   - shoujihuifu.com
   - shouyoubus.com
+  - showstart.com
   - shrbank.com
   - shssp.org
   - shuame.com
   - shuidichou.com
   - shuidihuzhu.com
   - shujuapi.com
+  - shujupie.com
   - shumensy.com
   - shuoshuokong.com
   - shuqi.com
+  - shuqiapi.com
+  - shuqiread.com
   - shuqireader.com
+  - shuqistat.com
   - shutcm.com
   - shwxzf-tencentclb.cloud
   - shwxzf-tencentclb.com
@@ -7301,6 +7592,7 @@ domain_suffix_set:
   - simei8.com
   - simplyipod.com
   - simuwang.com
+  - sina
   - sina.com
   - sina.net
   - sinaapp.com
@@ -7343,6 +7635,7 @@ domain_suffix_set:
   - sllssrq.com
   - smartcom.cc
   - smartisan.com
+  - smartont.net
   - smoba.net
   - smsvifv.com
   - smtcdn.com
@@ -7379,6 +7672,9 @@ domain_suffix_set:
   - sogou.com
   - sogou.net
   - sogoucdn.com
+  - sogoucdndl.com
+  - sogouimecdn.com
+  - sohu
   - sohu-inc.com
   - sohu.com
   - sohuapps.com
@@ -7440,6 +7736,7 @@ domain_suffix_set:
   - springtour.com
   - sq.cc
   - sqqnh.org
+  - sqreader.com
   - srccdn.com
   - srccdn2.com
   - srcge.com
@@ -7458,8 +7755,10 @@ domain_suffix_set:
   - starbaby.com
   - starlakelab.com
   - startssl.com
+  - starworldgames.com
   - static163.net
   - staticdn.net
+  - staticfile.net
   - staticfile.org
   - stcn.com
   - steampp.net
@@ -7495,6 +7794,8 @@ domain_suffix_set:
   - sunlife-everbright.com
   - sunrtb.com
   - suopingbao.com
+  - supercachenet.com
+  - supercachenode.com
   - supercell.com
   - superearsenjoy.com
   - superfix.com
@@ -7552,7 +7853,6 @@ domain_suffix_set:
   - szzfgjj.com
   - t-npm.com
   - t-tlearning.com
-  - t.sohu
   - t.tt
   - t00ls.cc
   - t00ls.net
@@ -7586,6 +7886,7 @@ domain_suffix_set:
   - tao123.com
   - taobao
   - taobao.com
+  - taobao.net
   - taobao.org
   - taobao.wang
   - taobaocdn.com
@@ -7598,6 +7899,7 @@ domain_suffix_set:
   - taomee.com
   - taopiaopiao.com
   - taotao.com
+  - taotian.com
   - taotv.com
   - taotv.net
   - tapd-app.com
@@ -7791,6 +8093,7 @@ domain_suffix_set:
   - tencentclb.zone
   - tencentcloud-aiot.com
   - tencentcloud-demo.com
+  - tencentcloud.com
   - tencentcloud.io
   - tencentcloudapi.com
   - tencentcloudapimarket.com
@@ -7901,6 +8204,7 @@ domain_suffix_set:
   - tencentfoundation.org
   - tencentga.com
   - tencentgames.co
+  - tencentgames.com
   - tencentgames.us
   - tencentgme.com
   - tencentgse.com
@@ -7924,6 +8228,7 @@ domain_suffix_set:
   - tencentmeeting.com
   - tencentmfa.com
   - tencentmind.com
+  - tencentmiying.com
   - tencentmovie.com
   - tencentmusic.com
   - tencentoa.com
@@ -7976,6 +8281,7 @@ domain_suffix_set:
   - tengyunqq.com
   - tenovatech.com
   - tenpay.com
+  - tenpayglobal.com
   - tensure.com
   - tenwukong.com
   - tenxcloud.com
@@ -8006,6 +8312,7 @@ domain_suffix_set:
   - tgovcloud.com
   - tgtianshanga.com
   - tgxuwgdi.com
+  - th-music.com
   - th-tencentclb.cloud
   - th-tencentclb.com
   - th-tencentclb.net
@@ -8051,6 +8358,7 @@ domain_suffix_set:
   - timipc.com
   - timmerse.com
   - tingbook.com
+  - tingmall.com
   - tingtingfm.com
   - tingyun.com
   - tipdim.org
@@ -8227,6 +8535,7 @@ domain_suffix_set:
   - trpc.center
   - trpc.group
   - trpc.tech
+  - trpc.中国
   - trpcdn.com
   - trpcdn.net
   - trtccloud.com
@@ -8282,7 +8591,7 @@ domain_suffix_set:
   - tutuapp.com
   - tuwan.com
   - tuwanjun.com
-  - tv.sohu
+  - tv189.com
   - tvappstore.net
   - tvodapi.com
   - tvodapibk.com
@@ -8349,7 +8658,9 @@ domain_suffix_set:
   - ubnw.net
   - ubssdic.com
   - ubuntukylin.com
+  - uc123.com
   - ucbug.com
+  - ucfly.com
   - ucgslb.com
   - ucgslb.info
   - ucgslb.net
@@ -8396,6 +8707,8 @@ domain_suffix_set:
   - ukipad.com
   - ukve4smo9gapv.com
   - ulikecam.com
+  - ulpay.com
+  - ultracachenode.com
   - um.run
   - umajor.net
   - umaszdc.com
@@ -8409,6 +8722,7 @@ domain_suffix_set:
   - unaming.info
   - unaming.net
   - uni-bielefeld.de
+  - unicom
   - unicomgd.com
   - unicompayment.com
   - unicompayment.net
@@ -8482,7 +8796,6 @@ domain_suffix_set:
   - v-jitp-dom.net
   - v-jitp-glo.com
   - v-jitp-glo.net
-  - v.sohu
   - v0668tm614.com
   - v2xdatacenter.com
   - v2xdatasource.com
@@ -8554,6 +8867,7 @@ domain_suffix_set:
   - vipstatic.com
   - visualstudio.com
   - vitaloffice.life
+  - viviv.com
   - vk6oqcevmd1a.com
   - vkrtzzc.com
   - vlinkapi.com
@@ -8642,6 +8956,7 @@ domain_suffix_set:
   - wangzherongyao.com
   - wanjiashow.com
   - wannianli8.com
+  - wannianqingjianzhan.com
   - wanplus.com
   - wanwan4399.com
   - wanwang.com
@@ -8673,6 +8988,7 @@ domain_suffix_set:
   - webgamehome.com
   - webkit.org
   - webkitgtk.org
+  - webnovel.com
   - webobjects.co.uk
   - webobjects.com
   - webobjects.de
@@ -8708,9 +9024,11 @@ domain_suffix_set:
   - wegamemail.com
   - wegameplus.com
   - weiaixiaoshuo.com
+  - weibo
   - weibo.com
   - weibo.tv
   - weibocdn.com
+  - weibopay.com
   - weiboums.com
   - weicaifu.com
   - weico.cc
@@ -8746,6 +9064,7 @@ domain_suffix_set:
   - wesingapp.com
   - west95582.com
   - westlaw.com
+  - wesure100.com
   - wetest.host
   - wetest.net
   - wetest.org
@@ -8812,10 +9131,12 @@ domain_suffix_set:
   - wo1wan.com
   - woa.com
   - woaanc.com
+  - woaihuoshan.com
   - woaiyt.com
   - wobaif.com
   - wodeyt.com
   - wodingche.com
+  - wohst8.com
   - wol.tv
   - wolai.com
   - wom186.com
@@ -8856,6 +9177,7 @@ domain_suffix_set:
   - wsdvs.net
   - wseqtza.com
   - wsfdn.com
+  - wsglb.com
   - wsglb.net
   - wsglb0.com
   - wsgtm1.com
@@ -8863,6 +9185,7 @@ domain_suffix_set:
   - wsgtm3.com
   - wshifen.com
   - wshttpdns.com
+  - wskwai.com
   - wsngb.com
   - wsoso.com
   - wsoss.com
@@ -8877,6 +9200,7 @@ domain_suffix_set:
   - wssvs.com
   - wssvs.net
   - wssyun.com
+  - wsukwai.com
   - wswebcdn.com
   - wswebcdn.info
   - wswebcdn.org
@@ -8967,6 +9291,7 @@ domain_suffix_set:
   - xcukezmr.com
   - xdrcftv.com
   - xdrig.com
+  - xdrtc.com
   - xdwan.com
   - xdxiaoshuo.com
   - xesimg.com
@@ -8979,6 +9304,8 @@ domain_suffix_set:
   - xhostfire.com
   - xhscdn.com
   - xhscdn.net
+  - xhslink.com
+  - xhsrcdn.com
   - xhw81pr263.com
   - xiachufang.com
   - xiamenair.com
@@ -8986,6 +9313,8 @@ domain_suffix_set:
   - xiami.fm
   - xiami.net
   - xianfae.com
+  - xiangrikuijianzhan.com
+  - xiangrikuisite.com
   - xianjiqun.com
   - xianousiqi.com
   - xiaoaiassist.com
@@ -9007,6 +9336,7 @@ domain_suffix_set:
   - xiaomi.com
   - xiaomi.net
   - xiaomi.org
+  - xiaomiauto.com
   - xiaomicache.com
   - xiaomicorp.com
   - xiaomicorp.net
@@ -9082,6 +9412,8 @@ domain_suffix_set:
   - xmcdn.com
   - xmgouemc.com
   - xmhouse.com
+  - xn--8y0a063a
+  - xn--9krt00a
   - xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
   - xn--fiqs8sxootzz.xn--hxt814e
   - xn--gtvq61aiijy0b.xn--hxt814e
@@ -9116,6 +9448,7 @@ domain_suffix_set:
   - xuanyaodang.com
   - xuanyaodang.net
   - xue51.com
+  - xueche.com
   - xueersi.com
   - xuekanba.com
   - xueqiu.com
@@ -9140,6 +9473,7 @@ domain_suffix_set:
   - xxrmb.com
   - xxsy.com
   - xxsy.net
+  - xxsypro.com
   - xxtmail.com
   - xycdn.com
   - xycloud.com
@@ -9162,12 +9496,14 @@ domain_suffix_set:
   - yaozh.com
   - yayagushi.com
   - ybccode.com
+  - ybscjp.com
   - ybtianshantu.com
   - yccdn.com
   - ycgame.com
   - ycrx360.com
   - yd43s2q51b.com
   - ydamc.com
+  - ydshengxue.com
   - ydstatic.com
   - ydvip00aa.com
   - ydvip00ab.com
@@ -9196,6 +9532,8 @@ domain_suffix_set:
   - yeshj.com
   - yesky.com
   - yeyingkf.com
+  - yeyou.com
+  - yeyoucdn.com
   - yeyousg.com
   - yfcache.com
   - yfcalc.com
@@ -9225,7 +9563,6 @@ domain_suffix_set:
   - yiigle.com
   - yikaochacha.com
   - yikexue.com
-  - yiliao.hupan.com
   - yillionbank.com
   - yingjia360.com
   - yingjiesheng.com
@@ -9235,6 +9572,7 @@ domain_suffix_set:
   - yinxiang.com
   - yinyuetai.com
   - yinzhaowang.com
+  - yiqianbao.com
   - yiqianbao.net
   - yiqifa.com
   - yiqifa.org
@@ -9242,6 +9580,7 @@ domain_suffix_set:
   - yiqioffice.com
   - yiqixie.com
   - yirgalab.com
+  - yisou.com
   - yisu.com
   - yitaifang.com
   - yitao.com
@@ -9285,17 +9624,22 @@ domain_suffix_set:
   - yodao.net
   - yodao.org
   - yodou.com
+  - yoojia.com
   - yoqoo.com
   - yoqoo.net
   - yoqoo.tv
   - youba.com
   - youboy.com
   - youdao.com
+  - youdaoads.com
   - youhua.com
   - youjiao.com
   - youke.co
   - youku.com
   - youku.org
+  - youku.tv
+  - youkuhonor.com
+  - youkuplay.com
   - youlian.fun
   - youmengchuangxiang.com
   - youqoo.net
@@ -9320,6 +9664,7 @@ domain_suffix_set:
   - yqb.com
   - yqbimg.com
   - yqbimg.net
+  - yqbmall.com
   - yqkk.link
   - yqmoybz.com
   - yqqqbm.com
@@ -9338,6 +9683,7 @@ domain_suffix_set:
   - yufuid.com
   - yufuid.net
   - yukhj.com
+  - yun
   - yun-app.net
   - yunaq.com
   - yunassess.com
@@ -9372,6 +9718,7 @@ domain_suffix_set:
   - yunos-inc.com
   - yunos.com
   - yunpan.com
+  - yunpei.com
   - yunqi.org
   - yunqishi.net
   - yunshipei.com
@@ -9391,11 +9738,13 @@ domain_suffix_set:
   - yunxinsvr.com
   - yunxinvcloud.com
   - yunxinvideo.com
+  - yunxiu.com
   - yunzhijia.com
   - yupoo.com
   - yuque.com
   - yushanfang.com
   - yushiyan.net
+  - yuweikuijianzhan.com
   - yux.team
   - yuzua.com
   - ywputxks.com
@@ -9431,6 +9780,7 @@ domain_suffix_set:
   - zabank.com
   - zabank.com.hk
   - zaifan.com
+  - zaixiankaoshi.com
   - zampda.net
   - zampdsp.com
   - zamplus.com
@@ -9466,6 +9816,9 @@ domain_suffix_set:
   - zhanzhang.net
   - zhaodanji.com
   - zhaokao.net
+  - zhaoliangji.com
+  - zhaoliangjipc.com
+  - zhaomishijie.com
   - zhaopin.com
   - zhcw.com
   - zhenai.com
@@ -9485,9 +9838,12 @@ domain_suffix_set:
   - zhixunfang.com
   - zhiziyun.com
   - zhongkao.com
+  - zhongyouex.com
   - zhuancorp.com
   - zhuangjiba.com
+  - zhuaninc.com
   - zhuanspirit.com
+  - zhuanstatic.com
   - zhuanyewanjia.com
   - zhuanzfx.com
   - zhuanzhuan.com
@@ -9511,6 +9867,7 @@ domain_suffix_set:
   - zjcdn.com
   - zjstv.com
   - zmengzhu.com
+  - zmifi.com
   - zmnxbc.com
   - zmz002.com
   - zmz2019.com
@@ -9538,6 +9895,7 @@ domain_suffix_set:
   - zszq.com
   - ztcexam.com
   - ztfsec.com
+  - ztna-dingtalk.com
   - ztnwork.com
   - zuche.com
   - zuchecdn.com
@@ -9564,6 +9922,26 @@ domain_suffix_set:
   - zyh365.com
   - zzcdnx.com
   - zzdtec.com
+  - 万网.中国
+  - 中国万网.中国
+  - 中国广播电视总台.中国
+  - 国家广播电视总台.中国
+  - 大话西游.com
+  - 大话西游.net
+  - 大话西游.中国
+  - 安居客.com
+  - 小度.中国
+  - 小米科技有限责任公司.中国
+  - 梦幻西游.com
+  - 梦幻西游.net
+  - 梦幻西游.中国
+  - 百度公司.网络
+  - 百度网站.中国
+  - 网址之家.中国
+  - 腾讯.中国
+  - 飞飞.com
+  - 飞飞.net
+  - 飞飞.中国
 domain_keyword_set:
   - .tmall.com
   - 101.226.129.
@@ -9823,6 +10201,11 @@ domain_keyword_set:
   - cnki.net
   - ctc.qzs.qzone.qq.com
   - deepdyve
+  - douyin
+  - douyinpic
+  - douyinstatic
+  - douyinvod
+  - ecombdapi
   - els-cdn
   - elsevier
   - erixaopan
@@ -9847,6 +10230,7 @@ domain_keyword_set:
   - ssl.apple.com
   - taobao
   - testflight
+  - toutiao
   - trip.com
   - ttcdn-tos.kkimg.cc
   - vip.ffzy-online
@@ -9863,3 +10247,6 @@ domain_keyword_set:
   - wogg
   - xiaoheixh
   - yydsys
+  - zijieapi
+  - zjcdn
+  - zjurl

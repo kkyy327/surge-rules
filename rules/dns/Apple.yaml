@@ -1,18 +1,12 @@
 # NAME: Apple
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-03 04:39:58
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios_rule_script
+# UPDATED: 2026-12-29 09:47:20
 no_resolve: true
 domain_set:
   - apple-events.akamaized.net
-  - appleworldwidedeveloper.hb-api.omtrdc.net
-  - appleworldwidedeveloper.sc.omtrdc.net
-  - beatselectronicsllc.tt.omtrdc.net
+  - apple-relay.fastly-edge.com
   - e16991.b.akamaiedge.net
-  - edge.apple
-  - icons.axm-usercontent-apple.com
-  - lookup-api.apple.com.edgekey.net
-  - p-events-delivery.akamaized.net
 domain_suffix_set:
   - 100beatscheap.com
   - 12diasdepresentesdeitunes.com
@@ -50,12 +44,20 @@ domain_suffix_set:
   - 5beatsbydre.com
   - 5lml.com
   - a0pple.net
+  - a1.mzstatic.com
+  - a2.mzstatic.com
+  - a3.mzstatic.com
+  - a4.mzstatic.com
+  - a5.mzstatic.com
   - aaagradeheadphones.com
   - aanaan.com
   - aapl.tw
   - aaplimg.com
   - abcheadphones.com
   - abeatsbydrdre.com
+  - adcdownload.apple.com
+  - adcdownload.apple.com.akadns.net
+  - advertising.apple.com
   - aeasyshop.com
   - airmay.com
   - airport.brussels
@@ -69,13 +71,18 @@ domain_suffix_set:
   - akadns.net
   - albeats.com
   - alchemysynth.com
+  - amp-api-updates.apps.apple.com
+  - amp-api.media.apple.com
   - annstores.net
+  - aod.itunes.apple.com
   - aokwholesale.net
   - ap0le.com
+  - api-adservices.apple.com
   - aple.com
   - aplestore.com
   - aplleipods.com
   - apole.com
+  - app-site-association.cdn-apple.com
   - app-store.wang
   - app0le.com
   - appe-store.com
@@ -83,7 +90,12 @@ domain_suffix_set:
   - appl.com
   - appl4e.com
   - appla.com
+  - appldnld-lb.apple.com.akadns.net
+  - appldnld.apple.com
+  - appldnld.apple.com.akadns.net
   - appldnld.apple.com.edgesuite.net
+  - appldnld.g.aaplimg.com
+  - apple
   - apple-appstore.cn
   - apple-cloudkit.com
   - apple-darwin.com
@@ -112,6 +124,8 @@ domain_suffix_set:
   - apple-store.cn
   - apple-store.net
   - apple-store.wang
+  - apple-studies.com
+  - apple-support.akadns.net
   - apple-usa.net
   - apple-watch.com.ru
   - apple.ae
@@ -135,6 +149,7 @@ domain_suffix_set:
   - apple.co.uk
   - apple.com
   - apple.com.af
+  - apple.com.akadns.net
   - apple.com.au
   - apple.com.bo
   - apple.com.br
@@ -143,6 +158,8 @@ domain_suffix_set:
   - apple.com.co
   - apple.com.de
   - apple.com.do
+  - apple.com.edgekey.net
+  - apple.com.edgekey.net.globalredir.akadns.net
   - apple.com.gr
   - apple.com.gy
   - apple.com.jm
@@ -252,6 +269,10 @@ domain_suffix_set:
   - applecomputerinc.info
   - applecomputers.co.nz
   - applecoronavirus.com
+  - appledaily.com
+  - appledaily.com.hk
+  - appledaily.com.tw
+  - appledaily.hk
   - appledarwin.com
   - appledarwin.net
   - appledns.cn
@@ -264,6 +285,8 @@ domain_suffix_set:
   - applefinalcutproworld.com
   - applefinalcutproworld.net
   - applefinalcutproworld.org
+  - applefruity.com
+  - applehealth.com.hk
   - applehongkong.com
   - applehongkong.com.hk
   - appleicloud.cn
@@ -272,6 +295,7 @@ domain_suffix_set:
   - appleid-iclou.com
   - appleid-uk.us
   - appleid.berlin
+  - appleid.cdn-apple.com
   - appleid.com
   - appleid.hamburg
   - appleid.hk
@@ -409,6 +433,8 @@ domain_suffix_set:
   - applewatchseries3.net
   - applewatchsport.com
   - appleweb.net
+  - appleworldwidedeveloper.hb-api.omtrdc.net
+  - appleworldwidedeveloper.sc.omtrdc.net
   - applexpo.net
   - applezh.com
   - applf.com
@@ -416,6 +442,8 @@ domain_suffix_set:
   - applle.com
   - applw.com
   - appmediagroup.com
+  - apps.apple.com
+  - apps.mzstatic.com
   - appsto.re
   - appstore.co.id
   - appstore.com
@@ -428,7 +456,10 @@ domain_suffix_set:
   - apyle.com
   - apzones.com
   - asto.re
+  - atnext.com
   - aucheapbeats.com
+  - audio-ssl.itunes.apple.com
+  - audio.itunes.apple.com
   - audiobeatsau.com
   - audiobeatsbydre.com
   - audiomonsterbeatsonline.com
@@ -436,6 +467,8 @@ domain_suffix_set:
   - auricularesbeatsbaratosshop.com
   - auricularesbeatsmarkt.com
   - ausbeatsbydrdre.com
+  - axm-usercontent-apple.com
+  - bag-cdn.itunes-apple.com.akadns.net
   - bag-glasses1.com
   - bandgirlz.com
   - baxsound.com
@@ -643,6 +676,7 @@ domain_suffix_set:
   - beatsearbudsheadphoness.com
   - beatselectronic.net
   - beatselectronics.com
+  - beatselectronicsllc.tt.omtrdc.net
   - beatsep.cn
   - beatsep.com
   - beatsep.net
@@ -709,10 +743,12 @@ domain_suffix_set:
   - begin-trade.com
   - bestbeats4u.com
   - bestiphonestuff.com
+  - bestmallawards.com
   - bestshoesale2014.net
   - biitii.com
   - blackfridaydrebeatsnew.com
   - blackfridaydrebeatsshop.com
+  - blobstore.apple.com
   - bloommicroventures.com
   - bookonsky.net
   - bossae.com
@@ -745,6 +781,7 @@ domain_suffix_set:
   - camelphat.com
   - camelspaceeffect.com
   - canada-beatsbydre.com
+  - captive.apple.com
   - carbon.com
   - carekit.org
   - casque-fr.com
@@ -764,6 +801,21 @@ domain_suffix_set:
   - catalina.hk
   - cdn-apple-mapkit.com
   - cdn-apple.com
+  - cdn-apple.com.akadns.net
+  - cdn-cn1.apple-mapkit.com
+  - cdn-cn2.apple-mapkit.com
+  - cdn-cn3.apple-mapkit.com
+  - cdn-cn4.apple-mapkit.com
+  - cdn.apple-mapkit.com
+  - cdn1.apple-mapkit.com
+  - cdn2.apple-mapkit.com
+  - cdn3.apple-mapkit.com
+  - cdn4.apple-mapkit.com
+  - cds-cdn.v.aaplimg.com
+  - cds.apple.com
+  - cds.apple.com.akadns.net
+  - cdsassets.apple.com
+  - certs.apple.com
   - cheap-beats-by-dre.net
   - cheap-beatsbydre.com
   - cheapbagshoes.com
@@ -821,14 +873,35 @@ domain_suffix_set:
   - chinaclothesstore.com
   - chomp.com
   - ciattackers.com
+  - cl1-cdn.origin-apple.com.akadns.net
+  - cl1.apple.com
+  - cl2-cn.apple.com
+  - cl2.apple.com
+  - cl2.apple.com.edgekey.net.globalredir.akadns.net
+  - cl3-cdn.origin-apple.com.akadns.net
+  - cl3.apple.com
+  - cl4-cdn.origin-apple.com.akadns.net
+  - cl4-cn.apple.com
+  - cl4.apple.com
+  - cl5-cdn.origin-apple.com.akadns.net
+  - cl5.apple.com
+  - clientflow.apple.com
+  - clientflow.apple.com.akadns.net
   - cmhalq.com
+  - cn-smp-paymentservices.apple.com
   - cnshopin.com
+  - configuration.apple.com
+  - configuration.apple.com.akadns.net
   - cooliphonecasesstore.com
   - coolmonster.net
   - coreml.net
+  - courier-push-apple.com.akadns.net
   - cozydrdrebeats.com
   - cqcorea.com
   - crashlytics.com
+  - crl.apple.com
+  - cstat.apple.com
+  - cstat.cdn-apple.com
   - cuffiesaldi.com
   - cups.org
   - custom-iphonecase.com
@@ -849,7 +922,10 @@ domain_suffix_set:
   - darwinsourcecode.com
   - dashwood360.com
   - dctbeatsbydre.com
+  - dd-cdn.origin-apple.com.akadns.net
   - dealsbeatsblackfriday.com
+  - dejavu.apple.com
+  - deluxe.com.hk
   - designeriphonescases.com
   - desktopmovie.com
   - desktopmovie.net
@@ -858,7 +934,12 @@ domain_suffix_set:
   - desktopmovies.org
   - detaliczny.com
   - developer-advisor.com
+  - developer.apple.com
+  - developerservices2.apple.com
   - device-manager.us
+  - devimages-cdn.apple.com
+  - devstreaming-cdn.apple.com
+  - digicert.cn
   - digicert.com
   - digitalhub.com
   - discountbeatsbydre-us.com
@@ -867,8 +948,10 @@ domain_suffix_set:
   - dispatcher.is.autonavi.com
   - dkbeatsbydre.com
   - dl-iphone.com
+  - doh.dns.apple.com
   - dot-mac.de
   - dotmac.de
+  - download.developer.apple.com
   - downloadsforipod.com
   - drbeatsukmart.com
   - drdre-beats.com
@@ -938,16 +1021,19 @@ domain_suffix_set:
   - emac.co.in
   - emac.in
   - emagic.de
+  - eracom.com.tw
   - esbeatsbydrebuy.com
   - etheadphones.com
   - euroipad.com
   - eworld.com
+  - experiments.apple.com
   - faceid99.com
   - faceid99.net
   - faceidglobal.com
   - faceshift.cn
   - facetime.net
   - famosascalvas.com
+  - fcs-keys-pub-prod.cdn-apple.com
   - finalcutpro.com
   - find-apple.com
   - findmybeats.com
@@ -964,13 +1050,41 @@ domain_suffix_set:
   - fundaiphone5s.com
   - gamebeforethegame.com
   - gc.apple.com
+  - gdmf-ados.apple.com
+  - gdmf.apple.com
+  - gdmf.apple.com.akadns.net
   - geoport.com
   - getdrebeatssale.com
+  - gg.apple.com
   - gmnetworks.net
   - gobeatsye.com
   - gobuyonlinestore.net
   - goodsdunk.net
+  - gs-loc-cn.apple.com
+  - gs-loc.apple.com
+  - gs.apple.com
+  - gsp10-ssl-cn.ls.apple.com
+  - gsp11-cn.ls.apple.com
+  - gsp12-cn.ls.apple.com
+  - gsp13-cn.ls.apple.com
+  - gsp4-cn.ls.apple.com
   - gsp4-cn.ls.apple.com.edgekey.net
+  - gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
+  - gsp5-cn.ls.apple.com
+  - gsp85-cn-ssl.ls.apple.com
+  - gspe11-2-cn-ssl.ls.apple.com
+  - gspe19-2-cn-ssl.ls-apple.com.akadns.net
+  - gspe19-2-cn-ssl.ls.apple.com
+  - gspe19-cn-ssl.ls.apple.com
+  - gspe19-cn.ls-apple.com.akadns.net
+  - gspe19-cn.ls.apple.com
+  - gspe21-ssl.ls.apple.com
+  - gspe35-ssl.ls.apple.com
+  - gspe79-cn-ssl.ls.apple.com
+  - gsra.apple.com
+  - guzzoni-apple-com.v.aaplimg.com
+  - guzzoni.apple.com
+  - guzzoni.smoot.apple.com
   - headphonepubs.com
   - headphones-cool.com
   - headphones-dre.com
@@ -992,6 +1106,8 @@ domain_suffix_set:
   - highdefinitionbeatsbydre.com
   - hipaa6020.com
   - hipzoom.net
+  - hls-amt.itunes.apple.com
+  - hls.itunes.apple.com
   - homepod.cn
   - honawalaan.com
   - hopstop.tv
@@ -1001,6 +1117,8 @@ domain_suffix_set:
   - hrsaz.com
   - i-book.com
   - i-book.net
+  - iad.apple.com
+  - iadsdk.apple.com
   - ibeats-uk.com
   - ibeatsbydre.cc
   - ibeatsbydre.com
@@ -1020,7 +1138,9 @@ domain_suffix_set:
   - icloud.ch
   - icloud.cn
   - icloud.com
+  - icloud.com.akadns.net
   - icloud.com.cn
+  - icloud.com.edgekey.net
   - icloud.de
   - icloud.ee
   - icloud.fi
@@ -1058,6 +1178,7 @@ domain_suffix_set:
   - icloudsetup.com
   - ids-apple.com
   - idvd.eu
+  - ig.apple.com
   - igoshopping.net
   - ikids.com
   - ilecture.co.nz
@@ -1077,6 +1198,7 @@ domain_suffix_set:
   - imacapple.com
   - imacapplecomputer.com
   - imacsources.com
+  - images.apple.com.edgekey.net.globalredir.akadns.net
   - imessage.tv
   - imonsterbeats.com
   - imovie.eu
@@ -1084,10 +1206,19 @@ domain_suffix_set:
   - imoviestage.com
   - incentivetravelgifts.com
   - indiaipad.com
+  - init-kt.apple.com
+  - init-p01md-lb.push-apple.com.akadns.net
+  - init-p01md.apple.com
+  - init-p01st-lb.push-apple.com.akadns.net
+  - init-p01st.push.apple.com
+  - init-s01st-lb.push-apple.com.akadns.net
+  - init-s01st.push.apple.com
+  - init.ess.apple.com
   - insidear.cn
   - insidemacintosh.com
   - ioffergift.com
   - ios-icloud.com
+  - iosapps.itunes.g.aaplimg.com
   - iosinthecar.com
   - ipa-iphone.net
   - ipad.co.kr
@@ -1109,10 +1240,13 @@ domain_suffix_set:
   - ipadmini.com.lk
   - ipadmini.lk
   - ipadpro.buzz
+  - ipcdn.apple.com
   - iphine.com
   - iphone-8.com.cn
   - iphone-cd.com
   - iphone-cn.com
+  - iphone-ld.apple.com
+  - iphone-ld.origin-apple.com.akadns.net
   - iphone-sh.com
   - iphone-vip1.com
   - iphone-vip2.com
@@ -1199,15 +1333,29 @@ domain_suffix_set:
   - ipodtouch.co
   - ipodtouch.com
   - ipple.com
+  - is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net
+  - is1-ssl.mzstatic.com
+  - is1.mzstatic.com
+  - is2-ssl.mzstatic.com
+  - is2.mzstatic.com
+  - is3-ssl.mzstatic.com
+  - is3.mzstatic.com
+  - is4-ssl.mzstatic.com
+  - is4.mzstatic.com
+  - is5-ssl.mzstatic.com
+  - is5.mzstatic.com
   - ischool.com
   - islamiccenterofnewlondon.com
+  - isu.apple.com.akadns.net
   - italiabeatsbydrdre.com
   - itools.info
   - itun.es
   - itunbes.com
   - ituneas.com
   - itunes-apple.cn
+  - itunes-apple.com.akadns.net
   - itunes-radio.net
+  - itunes.apple.com
   - itunes.ca
   - itunes.co
   - itunes.co.th
@@ -1220,6 +1368,7 @@ domain_suffix_set:
   - itunes.us
   - itunes12days.com
   - itunesapple.cn
+  - itunesconnect.apple.com
   - itunesessentials.com
   - itunesfestivals.com
   - itunesiradio.com
@@ -1234,6 +1383,7 @@ domain_suffix_set:
   - itunesradio.tv
   - itunesradio.tw
   - itunesstore.co
+  - itunesu.assets.itunes.com
   - itunesu.com
   - itunesu.net
   - iutunes.com
@@ -1257,6 +1407,8 @@ domain_suffix_set:
   - lojaiphone.com.br
   - lovebeatsdr.com
   - lovemarca.com
+  - ls-apple.com.akadns.net
+  - ls.apple.com
   - ls.apple.com.edgesuite.net
   - luckyissue.com
   - lyzsxx.com
@@ -1310,13 +1462,25 @@ domain_suffix_set:
   - macruby.org
   - mail.icloud.com.cn
   - mail.me.com
+  - mail.me.com.akadns.net
   - mairbeats.com
   - makeeu.com
   - mallheadphone.com
+  - mask-api.icloud.com
+  - mask-h2.icloud.com
+  - mask.icloud.com
   - mbeats-tech.com
   - mbheadphone.com
   - me.com
+  - me.com.akadns.net
+  - mensura.cdn-apple.com
+  - mesu-cdn.apple.com.akadns.net
+  - mesu-cdn.origin-apple.com.akadns.net
+  - mesu-china.apple.com.akadns.net
+  - mesu.apple.com
+  - mesu.g.aaplimg.com
   - micstl.com
+  - ml.cdn-apple.com
   - mmonsterheadphones.net
   - mobileme.dk
   - monbeats2013.com
@@ -1384,7 +1548,9 @@ domain_suffix_set:
   - moreheadphones.com
   - mr-apple.com.tw
   - ms4dre.com
+  - music.apple.com
   - musickit.net
+  - mvod.itunes.apple.com
   - myappleid.com
   - mybeatsbydrestudio.com
   - mybeatsbydreuk.com
@@ -1405,11 +1571,37 @@ domain_suffix_set:
   - newlysprung.net
   - newmonst1erbeatsto1re.com
   - newmonsterbeatsheadphones.com
+  - news-assets.apple.com
+  - news-client.apple.com
+  - news-edge.apple.com
+  - news-events.apple.com
   - newschristmasshopping.com
   - newton.com
   - next.com
+  - next.hk
+  - nextdigital.com.hk
+  - nextdigital.com.tw
+  - nextfilm.com.hk
+  - nextmag.com.tw
+  - nextmedia.com
+  - nextmedia.com.tw
+  - nextmgz.com
+  - nextplus.com.hk
+  - nexttv.com.tw
+  - nextwork.com.hk
+  - nextwork.com.tw
+  - nextwork.hk
+  - nextwork.tw
   - nflhotsalejerseys.com
   - nicesshop.net
+  - notary-submissions-prod.s3-accelerate.amazonaws.com
+  - notary-submissions-prod.s3.us-west-2.amazonaws.com
+  - nxtdig.com.hk
+  - nxtdig.com.tw
+  - ocsp-lb.apple.com.akadns.net
+  - ocsp.apple.com
+  - ocsp.g.aaplimg.com
+  - ocsp2.apple.com
   - offerairjordanlebron.com
   - officialbeatsbydreshop.com
   - officialbeatsbydrestore.com
@@ -1417,6 +1609,7 @@ domain_suffix_set:
   - officialheadphone.com
   - offrezdesipods.com
   - ogameblog.com
+  - omoplanet.com
   - onbeatsbydresale.com
   - onlineapplestore.com
   - onlinemonsterbeatsonsale.com
@@ -1424,23 +1617,43 @@ domain_suffix_set:
   - onsalekey.com
   - onsaletrend.com
   - organicfruitapps.com
+  - origin-apple.com.akadns.net
+  - oscdn.apple.com
+  - oscdn.origin-apple.com.akadns.net
+  - osrecovery.apple.com
+  - osxapps.itunes.g.aaplimg.com
   - outletbeatsshop.com
   - overapple.com
+  - p-events-delivery.akamaized.net
+  - pancake.apple.com
   - pascherbeatsmonster.com
   - paulsimon-music.com
+  - pba0.apple.com
   - perfectkickz.net
   - personeelsland.com
+  - phobos.apple.com
   - picknicekicks.net
   - pickshoesclothes.com
   - pillbeatsblackfridaysale.com
+  - play-edge.itunes.apple.com
+  - play.itunes.apple.com
+  - playgrounds-cdn.apple.com
   - pocketbiketrader.com
+  - podcasts.apple.com
   - powerbeats2wireless.com
   - powerbeatsbydrdre.com
   - powerbeatsbydre.com
   - powerbook.eu
+  - privilege.hk
+  - privilege.tw
+  - probe.siri.apple.com
+  - prod-support.apple-support.akadns.net
   - promonsterbeatsbydre.com
   - prostudiobeatscybersale.com
+  - publicassets.cdn-apple.com
   - pullstring.net
+  - push-apple.com.akadns.net
+  - push.apple.com
   - quatrowireless.com
   - quicktime.cc
   - quicktime.com
@@ -1449,6 +1662,9 @@ domain_suffix_set:
   - quicktime.net
   - quicktime.tv
   - qwapi.com
+  - radio-activity.itunes.apple.com
+  - radio-services.itunes.apple.com
+  - radio.itunes.apple.com
   - rbsgr.com
   - reform-apple.com
   - repsneakermall.com
@@ -1460,6 +1676,7 @@ domain_suffix_set:
   - researchkit.net
   - researchkit.org
   - researchkit.tv
+  - s.mzstatic.com
   - safebrowsing.apple
   - salebeatslasteststyle4you.com
   - saleblackfridaydrebeats.com
@@ -1467,8 +1684,16 @@ domain_suffix_set:
   - samebags.com
   - sanvaras.com
   - scnshop.cc
+  - secure-appldnld.apple.com
+  - seed-sequoia.siri.apple.com
+  - seed-swallow.siri.apple.com
+  - seed.siri.apple.com
+  - sequoia.apple.com
   - services-apple.net
   - servicetalk.io
+  - sh-pod2-smp-device.apple.com
+  - sharpdaily.tw
+  - shazam-insights.cdn-apple.com
   - shazam.com
   - shoers.com
   - shoestop2.com
@@ -1482,6 +1707,8 @@ domain_suffix_set:
   - shoppinguheadphones.com
   - simplyipod.com
   - siri.com
+  - skl.apple.com
+  - smp-device-content.apple.com
   - sneaker666.com
   - sneakerpage.net
   - sneakerskick.com
@@ -1490,18 +1717,40 @@ domain_suffix_set:
   - specialtyheadphones.com
   - spektral.cc
   - spiritclubs.com
+  - static.gc.apple.com
+  - stocks-sparkline-lb.apple.com.akadns.net
+  - stocks-sparkline.apple.com
+  - store.apple.com
   - store.apple.com.edgekey.net
+  - store.apple.com.edgekey.net.globalredir.akadns.net
+  - store.storeimages.apple.com.akadns.net
+  - store.storeimages.cdn-apple.com
   - straightouttasomewhere.com
+  - streamingaudio.itunes.apple.com
   - studiobeatsbydrdre.com
   - sulwerphoto.com
   - sunglassessale2014.com
   - superearsenjoy.com
   - supplybestjerseys.com
+  - support-china.apple-support.akadns.net
+  - support.apple.com
   - sustainthesound.com
   - sverigebeatsbydrdre.com
+  - swallow-apple-com.v.aaplimg.com
+  - swallow.apple.com
+  - swcatalog-cdn.apple.com.akadns.net
+  - swcatalog.apple.com
+  - swcdn.apple.com
+  - swcdn.g.aaplimg.com
+  - swdist.apple.com
+  - swdist.apple.com.akadns.net
+  - swdownload.apple.com
   - swift.org
   - swiftui.cn
   - swiftui.com.cn
+  - swscan-cdn.apple.com.akadns.net
+  - swscan.apple.com
+  - sylvan.apple.com
   - szcheapmonsterheadphones.com
   - szwinnertechnology.com
   - takegoto.com
@@ -1512,6 +1761,9 @@ domain_suffix_set:
   - thebeatsheadphonesale.com
   - theuab.net
   - thinkdifferent.us
+  - timestamp.apple.com
+  - tj-pod1-smp-device.apple.com
+  - tomonews.net
   - topbeatsbydrdreoutlet.com
   - topbeatsdealer.com
   - topbeatsforsale.com
@@ -1522,18 +1774,30 @@ domain_suffix_set:
   - truedepth3d.com
   - tryrating.com
   - tteshop.com
+  - tv.apple.com
   - tvappstore.net
+  - twnextdigital.com
   - ubnw.net
   - ukipad.com
   - unstyle.us
+  - updates-http.cdn-apple.com
+  - updates-http.cdn-apple.com.akadns.net
+  - updates.cdn-apple.com
   - usa-beatsbydreheadphonesonsale.net
   - v-has.com
+  - valid.apple.com
+  - valid.origin-apple.com.akadns.net
   - vertexsmb.com
   - vip-beats.com
   - vipbeatsbydre.com
   - vipheadphones.com
   - vipshoes2.com
   - wasdj.com
+  - weather-data.apple.com
+  - weather-data.apple.com.akadns.net
+  - weather-map.apple.com
+  - weather-map2.apple.com
+  - weatherkit.apple.com
   - webkit.org
   - webkitgtk.org
   - webobjects.co.uk
@@ -1545,13 +1809,16 @@ domain_suffix_set:
   - wholesalediscountpurses.com
   - wholesalefine.com
   - wholesaleonlinemart.com
+  - wkms-public.apple.com
   - worldcoinpay.com
   - wpewebkit.org
   - wuxiapple.com
   - wwapple.net
   - www-cdn.icloud.com.akadns.net
   - www-sms-apple.com
+  - www.apple.com
   - www.apple.com.edgekey.net
+  - www.apple.com.edgekey.net.globalredir.akadns.net
   - wwwapple.com
   - wwwapple.net
   - wwwapplemusic.com
@@ -1570,6 +1837,7 @@ domain_suffix_set:
   - xn--kput3imi374g.xn--hxt814e
   - xn--ohq11k7pl25iyo8a.cn
   - xn--ruq8a011kt6y.xn--hxt814e
+  - xp.apple.com
   - yourmonsterbeats.com
 domain_keyword_set:
   - apple-support.akadns.net
@@ -1577,5 +1845,7 @@ domain_keyword_set:
   - apple.com.edgekey.net
   - buy.itunes.apple.com
   - icloud.com.akadns.net
+  - icoudo
+  - icoudos
   - smp-device
   - testflight
