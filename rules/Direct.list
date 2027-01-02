@@ -1,13 +1,13 @@
 # NAME: Direct
 # REPO: https://github.com/kkyy327/surge-rules
 # UPSTREAM: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-29 09:44:25
+# UPDATED: 2027-01-02 16:52:51
 # DOMAIN: 78
-# DOMAIN-SUFFIX: 9860
+# DOMAIN-SUFFIX: 9869
 # DOMAIN-KEYWORD: 307
 # IP-CIDR: 321
 # IP-CIDR6: 106
-# TOTAL: 10676
+# TOTAL: 10685
 
 DOMAIN,ain.bgm.tv
 DOMAIN,alt1-mtalk.google.com
@@ -1608,6 +1608,7 @@ DOMAIN-SUFFIX,baiduwaf.com
 DOMAIN-SUFFIX,baiduwebgame.com
 DOMAIN-SUFFIX,baiduxiaodai.com
 DOMAIN-SUFFIX,baiduyangguang.org
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baiduyuncdn.com
 DOMAIN-SUFFIX,baiduyuncdn.net
 DOMAIN-SUFFIX,baiduyundns.com
@@ -2921,6 +2922,7 @@ DOMAIN-SUFFIX,cybermondaybeats4sale.com
 DOMAIN-SUFFIX,cybtc.com
 DOMAIN-SUFFIX,cyktqdrp.com
 DOMAIN-SUFFIX,cyol.com
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,cyts.com
 DOMAIN-SUFFIX,cz88.net
 DOMAIN-SUFFIX,cztv.com
@@ -3458,6 +3460,7 @@ DOMAIN-SUFFIX,eduei.com
 DOMAIN-SUFFIX,edulivevideo.com
 DOMAIN-SUFFIX,eedzvv.com
 DOMAIN-SUFFIX,eeyy.com
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,eflycloud.com
 DOMAIN-SUFFIX,eghimalayanak.com
 DOMAIN-SUFFIX,egpctiz.com
@@ -4592,6 +4595,7 @@ DOMAIN-SUFFIX,hrsaz.com
 DOMAIN-SUFFIX,hsbc.com
 DOMAIN-SUFFIX,hsbc.com.hk
 DOMAIN-SUFFIX,hsfund.com
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,htcases.com
 DOMAIN-SUFFIX,hteacher.net
 DOMAIN-SUFFIX,html5mark.com
@@ -6116,6 +6120,7 @@ DOMAIN-SUFFIX,minishops.co
 DOMAIN-SUFFIX,minitiao.com
 DOMAIN-SUFFIX,miot-spec.org
 DOMAIN-SUFFIX,mipay.com
+DOMAIN-SUFFIX,mipay.net
 DOMAIN-SUFFIX,mipcdn.com
 DOMAIN-SUFFIX,mipengine.com
 DOMAIN-SUFFIX,mipengine.org
@@ -6136,6 +6141,7 @@ DOMAIN-SUFFIX,miui-fxcse.avlyun.com
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,miusi.co
 DOMAIN-SUFFIX,miwifi.com
+DOMAIN-SUFFIX,mixiaojin.com
 DOMAIN-SUFFIX,mixinshe.com
 DOMAIN-SUFFIX,miyoushe.com
 DOMAIN-SUFFIX,miyun.com
@@ -6927,6 +6933,7 @@ DOMAIN-SUFFIX,qhsetup.com
 DOMAIN-SUFFIX,qhstatic.com
 DOMAIN-SUFFIX,qhtui.com
 DOMAIN-SUFFIX,qhupdate.com
+DOMAIN-SUFFIX,qiandai.com
 DOMAIN-SUFFIX,qiandunvpn.com
 DOMAIN-SUFFIX,qiangbus.com
 DOMAIN-SUFFIX,qianjia.com
@@ -8171,6 +8178,7 @@ DOMAIN-SUFFIX,tencentcloudga030.net
 DOMAIN-SUFFIX,tencentcloudipv6.com
 DOMAIN-SUFFIX,tencentcloudlab.com
 DOMAIN-SUFFIX,tencentcloudlive.com
+DOMAIN-SUFFIX,tencentcloudmaas.com
 DOMAIN-SUFFIX,tencentcloudmarket.com
 DOMAIN-SUFFIX,tencentcloudmq.com
 DOMAIN-SUFFIX,tencentcloudns.com
@@ -8228,6 +8236,7 @@ DOMAIN-SUFFIX,tencentlegalservices.com
 DOMAIN-SUFFIX,tencentlink.com
 DOMAIN-SUFFIX,tencentlkfz.com
 DOMAIN-SUFFIX,tencentlog.com
+DOMAIN-SUFFIX,tencentmaas.com
 DOMAIN-SUFFIX,tencentmdb.com
 DOMAIN-SUFFIX,tencentmeeting.com
 DOMAIN-SUFFIX,tencentmfa.com

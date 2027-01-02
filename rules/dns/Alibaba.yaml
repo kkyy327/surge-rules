@@ -1,7 +1,7 @@
 # NAME: Alibaba
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios_rule_script
-# UPDATED: 2026-12-29 09:47:24
+# UPDATED: 2027-01-02 16:54:45
 no_resolve: true
 domain_suffix_set:
   - 0co3geye.cn
@@ -381,6 +381,7 @@ domain_suffix_set:
   - cloudhost.link
   - cm.ipinyou.com
   - cn-beijing.aliyuncs.com
+  - cn-beijing.maas.aliyuncs.com
   - cn-chengdu.aliyuncs.com
   - cn-guangzhou.aliyuncs.com
   - cn-hangzhou.aliyuncs.com
@@ -401,6 +402,7 @@ domain_suffix_set:
   - d22a.com
   - damai.cn
   - danniao.com
+  - dashscope.aliyuncs.com
   - dawnjs.com
   - dayu.com
   - dayu.work
@@ -437,6 +439,7 @@ domain_suffix_set:
   - e22a.com
   - e8h2ty.tdum.alibaba.com
   - edcfda.com
+  - effirst.com
   - eghimalayanak.com
   - ejhimalayanje.com
   - ele.me

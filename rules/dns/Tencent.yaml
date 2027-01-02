@@ -1,7 +1,7 @@
 # NAME: Tencent
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios_rule_script
-# UPDATED: 2026-12-29 09:47:27
+# UPDATED: 2027-01-02 16:54:47
 no_resolve: true
 domain_set:
   - slife.xy-asia.com
@@ -1955,6 +1955,7 @@ domain_suffix_set:
   - tencentcloudlab.com
   - tencentcloudlive.cn
   - tencentcloudlive.com
+  - tencentcloudmaas.com
   - tencentcloudmarket.com
   - tencentcloudmq.cn
   - tencentcloudmq.com
@@ -2043,9 +2044,11 @@ domain_suffix_set:
   - tencentlink.com
   - tencentlkfz.com
   - tencentlog.com
+  - tencentmaas.com
   - tencentmdb.cn
   - tencentmdb.com
   - tencentmdb.com.cn
+  - tencentmeeting.cn
   - tencentmeeting.com
   - tencentmfa.cn
   - tencentmfa.com

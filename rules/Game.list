@@ -1,12 +1,12 @@
 # NAME: Game
 # REPO: https://github.com/kkyy327/surge-rules
 # UPSTREAM: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-29 09:44:27
+# UPDATED: 2027-01-02 16:52:54
 # DOMAIN: 74
-# DOMAIN-SUFFIX: 1212
+# DOMAIN-SUFFIX: 1215
 # DOMAIN-KEYWORD: 16
 # IP-CIDR: 58
-# TOTAL: 1360
+# TOTAL: 1363
 
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -230,6 +230,7 @@ DOMAIN-SUFFIX,blzddistkr1-a.akamaihd.net
 DOMAIN-SUFFIX,blzmedia-a.akamaihd.net
 DOMAIN-SUFFIX,blznav.akamaized.net
 DOMAIN-SUFFIX,blzstatic.cn
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,bnet.163.com
 DOMAIN-SUFFIX,bnetcmsus-a.akamaihd.net
 DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net
@@ -512,6 +513,7 @@ DOMAIN-SUFFIX,humblebundle.com
 DOMAIN-SUFFIX,hutpromos.com
 DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,hycdn.com
+DOMAIN-SUFFIX,hyhudong.com
 DOMAIN-SUFFIX,hypergryph.cn
 DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,hypergryph.com.cn
@@ -625,6 +627,7 @@ DOMAIN-SUFFIX,maimai.wahlap.com
 DOMAIN-SUFFIX,maindown4399.com
 DOMAIN-SUFFIX,majsoul-hk-client.cn-hongkong.log.aliyuncs.com
 DOMAIN-SUFFIX,makearmanotwar.com
+DOMAIN-SUFFIX,manjuu.com
 DOMAIN-SUFFIX,marioandluigidreamteam.com
 DOMAIN-SUFFIX,mariobroswii.com
 DOMAIN-SUFFIX,mariokart.cn

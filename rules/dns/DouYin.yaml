@@ -1,7 +1,7 @@
 # NAME: DouYin
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios_rule_script
-# UPDATED: 2026-12-29 09:47:09
+# UPDATED: 2027-01-02 16:54:34
 domain_set:
   - bytedance.map.fastly.net
   - lf16-effectcdn.byteeffecttos-g.com
@@ -26,6 +26,9 @@ domain_suffix_set:
   - activity05.com
   - activitybyte.com
   - ad.toutiao.com
+  - ads-api.tiktok.com
+  - ads-sg.tiktok.com
+  - ads.tiktok.com
   - ai-guardrail.com
   - ai-guardrail.com.cn
   - ai-kaleidoscope.com
@@ -40,6 +43,7 @@ domain_suffix_set:
   - amemv.cn
   - amemv.com
   - amemv.net
+  - analytics-sg.tiktok.com
   - analytics.tiktok.com
   - anycross.com
   - api-building.fun
@@ -314,6 +318,7 @@ domain_suffix_set:
   - doubao-dev.com
   - doubao.cn
   - doubao.com
+  - doubao.link
   - doubaoapps.com
   - doubaocdn.com
   - doubo03.com

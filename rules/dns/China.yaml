@@ -1,7 +1,7 @@
 # NAME: China
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios_rule_script
-# UPDATED: 2026-12-29 09:47:27
+# UPDATED: 2027-01-02 16:54:47
 no_resolve: true
 domain_set:
   - ain.bgm.tv
@@ -1604,6 +1604,7 @@ domain_suffix_set:
   - baiduwebgame.com
   - baiduxiaodai.com
   - baiduyangguang.org
+  - baiduyijian.com
   - baiduyuncdn.com
   - baiduyuncdn.net
   - baiduyundns.com
@@ -2917,6 +2918,7 @@ domain_suffix_set:
   - cybtc.com
   - cyktqdrp.com
   - cyol.com
+  - cysuo.com
   - cyts.com
   - cz88.net
   - cztv.com
@@ -3454,6 +3456,7 @@ domain_suffix_set:
   - edulivevideo.com
   - eedzvv.com
   - eeyy.com
+  - effirst.com
   - eflycloud.com
   - eghimalayanak.com
   - egpctiz.com
@@ -4588,6 +4591,7 @@ domain_suffix_set:
   - hsbc.com
   - hsbc.com.hk
   - hsfund.com
+  - hstong.com
   - htcases.com
   - hteacher.net
   - html5mark.com
@@ -6112,6 +6116,7 @@ domain_suffix_set:
   - minitiao.com
   - miot-spec.org
   - mipay.com
+  - mipay.net
   - mipcdn.com
   - mipengine.com
   - mipengine.org
@@ -6132,6 +6137,7 @@ domain_suffix_set:
   - miui.com
   - miusi.co
   - miwifi.com
+  - mixiaojin.com
   - mixinshe.com
   - miyoushe.com
   - miyun.com
@@ -6923,6 +6929,7 @@ domain_suffix_set:
   - qhstatic.com
   - qhtui.com
   - qhupdate.com
+  - qiandai.com
   - qiandunvpn.com
   - qiangbus.com
   - qianjia.com
@@ -8167,6 +8174,7 @@ domain_suffix_set:
   - tencentcloudipv6.com
   - tencentcloudlab.com
   - tencentcloudlive.com
+  - tencentcloudmaas.com
   - tencentcloudmarket.com
   - tencentcloudmq.com
   - tencentcloudns.com
@@ -8224,6 +8232,7 @@ domain_suffix_set:
   - tencentlink.com
   - tencentlkfz.com
   - tencentlog.com
+  - tencentmaas.com
   - tencentmdb.com
   - tencentmeeting.com
   - tencentmfa.com

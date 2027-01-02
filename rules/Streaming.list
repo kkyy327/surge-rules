@@ -1,13 +1,13 @@
 # NAME: Streaming
 # REPO: https://github.com/kkyy327/surge-rules
 # UPSTREAM: ConnersHua/RuleGo !CN (base) + mingforge services + YouTube
-# UPDATED: 2026-12-29 09:46:13
-# DOMAIN: 96
+# UPDATED: 2027-01-02 16:54:14
+# DOMAIN: 97
 # DOMAIN-SUFFIX: 810
 # DOMAIN-KEYWORD: 21
 # IP-CIDR: 18
 # IP-CIDR6: 1
-# TOTAL: 954
+# TOTAL: 955
 
 DOMAIN,aod-dash-uk-live.akamaized.net
 DOMAIN,aod-hls-uk-live.akamaized.net
@@ -27,6 +27,7 @@ DOMAIN,d17lx9ucc6k9fc.cloudfront.net
 DOMAIN,d1ckiw6kv3s3l5.cloudfront.net
 DOMAIN,d1g1f25tn8m2e6.cloudfront.net
 DOMAIN,d1m7jfoe9zdc1j.cloudfront.net
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN,d1mhjrowxxagfy.cloudfront.net
 DOMAIN,d1ndex63qxojbr.cloudfront.net
 DOMAIN,d1oca24q5dwo6d.cloudfront.net
